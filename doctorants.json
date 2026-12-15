@@ -22,7 +22,14 @@
   {
     "name": "HMAIDA Sanaa",
     "year": 2021,
-    "supervision": "EL HASSOUNI"
+    "supervision": "Mohammed EL HASSOUNI",
+    "supervisors": [
+      {
+        "role": "director",
+        "name": "Mohammed EL HASSOUNI",
+        "memberId": "membre-el-hassouni-mohammed"
+      }
+    ]
   },
   {
     "name": "BOUKBIR Halima",
@@ -36,18 +43,53 @@
   },
   {
     "name": "MOUMNI Nour-eddine",
-    "year": 2021,
-    "supervision": "EL ALAOUI"
+    "year": 2020,
+    "supervision": "Rachid ALAOUI / Kiouach Driss",
+    "supervisors": [
+      {
+        "name": "Rachid ALAOUI",
+        "memberId": "membre-alaoui-rachid",
+        "role": "director"
+      },
+      {
+        "name": "Kiouach Driss",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "GOUNINE Yassine",
     "year": 2021,
-    "supervision": "MINAOUI/LAAROUSSI"
+    "supervision": "Khalid MINAOUI / Mohamed LAAROUSSI",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Mohamed LAAROUSSI",
+        "memberId": "membre-laaroussi-mohamed",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "EL ANZOUL Nouhayla",
     "year": 2022,
-    "supervision": "KARFA BEKALI/MINAOUI"
+    "supervision": "Younes KARFA BEKALI / Khalid MINAOUI",
+    "supervisors": [
+      {
+        "name": "Younes KARFA BEKALI",
+        "role": "director",
+        "memberId": "membre-karfa-bekali-younes"
+      },
+      {
+        "name": "Khalid MINAOUI",
+        "role": "coSupervisor",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ]
   },
   {
     "name": "BAZAY Fatima Ez-zahraa",
@@ -62,17 +104,24 @@
   {
     "name": "EDDAOUDI Zahra",
     "year": 2022,
-    "supervision": "MINAOUI/EL GHAZI"
+    "supervision": "Khalid MINAOUI / Zineb AARAB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Zineb AARAB",
+        "memberId": "membre-aarab-zineb",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "NAJI Nidal",
     "year": 2022,
     "supervision": "MINAOUI/EL HAZITI"
-  },
-  {
-    "name": "HANINE Meryem",
-    "year": 2022,
-    "supervision": "OUMSSIS/ZYTOUNE"
   },
   {
     "name": "BOUDMEN Khadija",
@@ -83,11 +132,6 @@
     "name": "HADDIOUI Yassine",
     "year": 2022,
     "supervision": "MINAOUI/RAHMOUNI"
-  },
-  {
-    "name": "IATTA Aicha",
-    "year": 2022,
-    "supervision": "MINAOUI/BELMAJDOUB"
   },
   {
     "name": "LICER Marwa",
@@ -112,7 +156,18 @@
   {
     "name": "EL MOHAMADI Houda",
     "year": 2023,
-    "supervision": "EL HASSOUNI"
+    "supervision": "Mohammed EL HASSOUNI / JENNANE RACHID",
+    "supervisors": [
+      {
+        "name": "Mohammed EL HASSOUNI",
+        "memberId": "membre-el-hassouni-mohammed",
+        "role": "director"
+      },
+      {
+        "name": "JENNANE RACHID",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "EL BELGHITI Younes",
@@ -122,7 +177,23 @@
   {
     "name": "SIYAH Youssef",
     "year": 2023,
-    "supervision": "MINAOUI/BELMAJDOUB"
+    "supervision": "Khalid MINAOUI / Hanae BELMAJDOUB / SAOUDI Samir",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae",
+        "role": "coSupervisor"
+      },
+      {
+        "name": "SAOUDI Samir",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "EL OMARI Mouad",
@@ -135,19 +206,21 @@
     "supervision": "MINAOUI/MEKOUAR"
   },
   {
-    "name": "LAKRAD Youssef",
-    "year": 2023,
-    "supervision": "MINAOUI/DAOUDI"
-  },
-  {
-    "name": "MOHIDDINE Meryem",
-    "year": 2023,
-    "supervision": "RHOULAMI"
-  },
-  {
     "name": "DAALI Noussaiba",
     "year": 2023,
-    "supervision": "MOULINE/CHERDAL"
+    "supervision": "Salma MOULINE / Safae CHERDAL",
+    "supervisors": [
+      {
+        "name": "Salma MOULINE",
+        "role": "director",
+        "memberId": "membre-mouline-salma"
+      },
+      {
+        "name": "Safae CHERDAL",
+        "role": "coSupervisor",
+        "memberId": "membre-cherdal-safae"
+      }
+    ]
   },
   {
     "name": "EL HOUSNA Imane",
@@ -162,12 +235,19 @@
   {
     "name": "AFARTASS Soumia",
     "year": 2023,
-    "supervision": "MINAOUI/ATAALAH"
-  },
-  {
-    "name": "MOKFI Chaima",
-    "year": 2023,
-    "supervision": "RHOULAMI"
+    "supervision": "Khalid MINAOUI / Fadoua ATAA ALLAH",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Fadoua ATAA ALLAH",
+        "memberId": "membre-ataa-allah-fadoua",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "EL YOUSSOUFI Maryam",
@@ -177,7 +257,18 @@
   {
     "name": "BOUJMIRAZ Salma",
     "year": 2023,
-    "supervision": "EL MALIANI/DARHMAOUI"
+    "supervision": "Ahmed DRISSI EL MALIANI / Hassane Darhmaoui",
+    "supervisors": [
+      {
+        "name": "Ahmed DRISSI EL MALIANI",
+        "role": "director",
+        "memberId": "membre-drissi-el-maliani-ahmed"
+      },
+      {
+        "name": "Hassane Darhmaoui",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "NZOBANTOU Emmanuel",
@@ -212,7 +303,19 @@
   {
     "name": "AZIACH Nouhaila",
     "year": 2024,
-    "supervision": "MINAOUI/OUADOU"
+    "supervision": "Khalid MINAOUI / Mourad OUADOU",
+    "supervisors": [
+      {
+        "role": "director",
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid"
+      },
+      {
+        "role": "coSupervisor",
+        "name": "Mourad OUADOU",
+        "memberId": "membre-ouadou-mourad"
+      }
+    ]
   },
   {
     "name": "BOUZAIDI TIALI Imane",
@@ -220,44 +323,72 @@
     "supervision": "MINAOUI/AARAB"
   },
   {
-    "name": "NAHRI Doha",
-    "year": 2024,
-    "supervision": "MINAOUI/BELMAJDOUB"
-  },
-  {
-    "name": "BAZHAR Rachid",
-    "year": 2024,
-    "supervision": "HIMMI/MEKOUAR"
-  },
-  {
-    "name": "MASSOUAD Nouhaila",
-    "year": 2024,
-    "supervision": "MINAOUI/BARA"
-  },
-  {
     "name": "ELALAOUY ELMHAMDI Reda",
     "year": 2024,
-    "supervision": "MINAOUI/BELMAJDOUB"
+    "supervision": "Khalid MINAOUI / Hanae BELMAJDOUB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "MANFOUCHI Bouchra",
     "year": 2024,
-    "supervision": "MINAOUI/BELMAJDOUB"
+    "supervision": "Khalid MINAOUI / Hanae BELMAJDOUB",
+    "supervisors": [
+      {
+        "role": "director",
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid"
+      },
+      {
+        "role": "coSupervisor",
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae"
+      }
+    ]
   },
   {
     "name": "EZAHIDI Houda",
     "year": 2024,
-    "supervision": "MINAOUI/SAADANE"
+    "supervision": "Khalid MINAOUI / Rachid SAADANE",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Rachid SAADANE",
+        "memberId": "membre-saadane-rachid",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "Rhefrali Najwa",
     "year": 2024,
-    "supervision": "MINAOUI/SAHBANI"
-  },
-  {
-    "name": "ERAFII Walid",
-    "year": 2024,
-    "supervision": "RHOULAMI"
+    "supervision": "Khalid MINAOUI / Hajar SAHBANI",
+    "supervisors": [
+      {
+        "role": "director",
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid"
+      },
+      {
+        "role": "coSupervisor",
+        "name": "Hajar SAHBANI",
+        "memberId": "membre-sahbani-hajar"
+      }
+    ]
   },
   {
     "name": "ZRIMEK Zakariae",
@@ -277,7 +408,14 @@
   {
     "name": "AZZI Mohamed-Ali",
     "year": 2024,
-    "supervision": "MAAOUNI"
+    "supervision": "Abderrahman MAAOUNI",
+    "supervisors": [
+      {
+        "name": "Abderrahman MAAOUNI",
+        "memberId": "membre-maaouni-abderrahman",
+        "role": "director"
+      }
+    ]
   },
   {
     "name": "ADIM Khadija",
@@ -295,44 +433,33 @@
     "supervision": "MINAOUI/BARA"
   },
   {
-    "name": "TOUMI Nawar",
-    "year": 2024,
-    "supervision": "MOULINE/CHARDAL"
-  },
-  {
-    "name": "MALIKI Wissal",
-    "year": 2024,
-    "supervision": "OUADOU/MOHTARAM"
-  },
-  {
-    "name": "SALHI Abderrahman",
-    "year": 2024,
-    "supervision": "EL HASSOUNI"
-  },
-  {
     "name": "EL MOUTAOUAKKIL Abdelhak",
     "year": 2024,
     "supervision": "EL RHALEB/BARA"
   },
   {
-    "name": "BZZOU Mounir",
-    "year": 2024,
-    "supervision": "KARFA BEKALI"
-  },
-  {
     "name": "CHAJARI Issam",
     "year": 2024,
-    "supervision": "KARFA BEKALI"
+    "supervision": "Younes KARFA BEKALI",
+    "supervisors": [
+      {
+        "name": "Younes KARFA BEKALI",
+        "memberId": "membre-karfa-bekali-younes",
+        "role": "director"
+      }
+    ]
   },
   {
     "name": "LAZAAR Zakaria",
     "year": 2024,
-    "supervision": "KARFA BEKALI"
-  },
-  {
-    "name": "MEZIANE Karima",
-    "year": 2024,
-    "supervision": "KARFA BEKALI"
+    "supervision": "Younes KARFA BEKALI",
+    "supervisors": [
+      {
+        "name": "Younes KARFA BEKALI",
+        "memberId": "membre-karfa-bekali-younes",
+        "role": "director"
+      }
+    ]
   },
   {
     "name": "ASSADI Mouad",
@@ -342,27 +469,87 @@
   {
     "name": "BENLAMKADEM Ayoub",
     "year": 2024,
-    "supervision": "MINAOUI/EL GHAZI"
+    "supervision": "Khalid MINAOUI / Asmae ELGHAZI",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Asmae ELGHAZI",
+        "memberId": "membre-elghazi-asmae",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "KATIBA Imad",
     "year": 2024,
-    "supervision": "MINAOUI/BELMAJDOUB"
+    "supervision": "Khalid MINAOUI / Hanae BELMAJDOUB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "LAZAAR Ahmed",
     "year": 2024,
-    "supervision": "MINAOUI/EL GHAZI"
+    "supervision": "Khalid MINAOUI / Asmae ELGHAZI",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Asmae ELGHAZI",
+        "memberId": "membre-elghazi-asmae",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "OUNINISSE Nour-Eddine",
     "year": 2024,
-    "supervision": "MINAOUI/LAHMIDI"
+    "supervision": "Khalid MINAOUI / Ayoub LAHMIDI",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "role": "director",
+        "memberId": "membre-minaoui-khalid"
+      },
+      {
+        "name": "Ayoub LAHMIDI",
+        "role": "coSupervisor",
+        "memberId": "membre-lahmidi-ayoub"
+      }
+    ]
   },
   {
     "name": "ZAGHLOUN Wafae",
     "year": 2024,
-    "supervision": "MINAOUI/ATAALAH"
+    "supervision": "Khalid MINAOUI / Fadoua ATAA ALLAH",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Fadoua ATAA ALLAH",
+        "memberId": "membre-ataa-allah-fadoua",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "HITRANE Chaimae",
@@ -372,12 +559,19 @@
   {
     "name": "CHEMAOU Doha",
     "year": 2024,
-    "supervision": "OUMSSIS"
-  },
-  {
-    "name": "JAMAI Abdelali",
-    "year": 2024,
-    "supervision": "RZIZA"
+    "supervision": "Leila ESSANNOUNI / Khalid MINAOUI",
+    "supervisors": [
+      {
+        "name": "Leila ESSANNOUNI",
+        "memberId": "membre-essannouni-leila",
+        "role": "director"
+      },
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "EL AIMAR Salma",
@@ -402,17 +596,53 @@
   {
     "name": "EL OUBAIDI Halima",
     "year": 2025,
-    "supervision": "MINAOUI/ATAAALLAH"
+    "supervision": "Khalid MINAOUI / Fadoua ATAA ALLAH",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Fadoua ATAA ALLAH",
+        "memberId": "membre-ataa-allah-fadoua",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "HAMZAOUI Nada",
     "year": 2025,
-    "supervision": "MINAOUI/IBADAH"
+    "supervision": "Khalid MINAOUI / Nissrine IBADAH",
+    "supervisors": [
+      {
+        "role": "director",
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid"
+      },
+      {
+        "role": "coSupervisor",
+        "name": "Nissrine IBADAH",
+        "memberId": "membre-ibadah-nissrine"
+      }
+    ]
   },
   {
     "name": "BOUKHRIS Leila",
     "year": 2025,
-    "supervision": "MINAOUI/NAZIH"
+    "supervision": "Khalid MINAOUI / Marouane NAZIH",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Marouane NAZIH",
+        "memberId": "membre-nazih-marouane",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "ZAARI JABRI Ahmed",
@@ -422,22 +652,31 @@
   {
     "name": "EL MGHABAR Bilal",
     "year": 2025,
-    "supervision": "RZIZA"
-  },
-  {
-    "name": "HASSOINE Ayoub",
-    "year": 2025,
-    "supervision": "MINAOUI/BELMAJDOUB"
-  },
-  {
-    "name": "ZARROUK Othmane",
-    "year": 2025,
-    "supervision": "MINAOUI/BELMAJDOUB"
+    "supervision": "Mohammed RZIZA",
+    "supervisors": [
+      {
+        "name": "Mohammed RZIZA",
+        "memberId": "membre-rziza-mohammed",
+        "role": "director"
+      }
+    ]
   },
   {
     "name": "EL QABA Meriam",
     "year": 2025,
-    "supervision": "BALLIHI       /BELHAJEM"
+    "supervision": "Lahoucine BALLIHI / Ikram BELHAJEM",
+    "supervisors": [
+      {
+        "name": "Lahoucine BALLIHI",
+        "memberId": "membre-ballihi-lahoucine",
+        "role": "director"
+      },
+      {
+        "name": "Ikram BELHAJEM",
+        "memberId": "membre-belhajem-ikram",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "EL HASSOUNI Oussama",
@@ -450,11 +689,6 @@
     "supervision": "EL HASSOUNI"
   },
   {
-    "name": "BENZOUITINE Zakariae",
-    "year": 2025,
-    "supervision": "EL HASSOUNI"
-  },
-  {
     "name": "DEKPE Kossi Elolo Bernard",
     "year": 2025,
     "supervision": "EL      HASSOUNI/EL MALIANI"
@@ -462,82 +696,166 @@
   {
     "name": "GAMAL Hibat Allah",
     "year": 2025,
-    "supervision": "EL HASSOUNI"
+    "supervision": "Mohammed EL HASSOUNI / El omari mounir",
+    "supervisors": [
+      {
+        "name": "Mohammed EL HASSOUNI",
+        "memberId": "membre-el-hassouni-mohammed",
+        "role": "director"
+      },
+      {
+        "name": "El omari mounir",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "LABRAZI Riham",
     "year": 2025,
-    "supervision": "EL HAZTI/EL HASSOUNI"
+    "supervision": "Mohammed EL HAZITI / Mohammed EL HASSOUNI",
+    "supervisors": [
+      {
+        "role": "director",
+        "name": "Mohammed EL HAZITI",
+        "memberId": "membre-el-haziti-mohammed"
+      },
+      {
+        "role": "coSupervisor",
+        "name": "Mohammed EL HASSOUNI",
+        "memberId": "membre-el-hassouni-mohammed"
+      }
+    ]
   },
   {
     "name": "IGDMIOUNE Soufiane",
     "year": 2025,
-    "supervision": "EL RHALEB/HAMIDI"
+    "supervision": "El Houssaine EL RHALEB / Lakbir El Hamidi",
+    "supervisors": [
+      {
+        "name": "El Houssaine EL RHALEB",
+        "memberId": "membre-el-rhaleb-el-houssaine",
+        "role": "director"
+      },
+      {
+        "name": "Lakbir El Hamidi",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "BOUKHANNI Doha",
     "year": 2025,
-    "supervision": "HOUARI/MOULINE"
-  },
-  {
-    "name": "DERGAOUI Oumaima",
-    "year": 2025,
-    "supervision": "KARFA      BEKALI/SAIDI"
+    "supervision": "Soumaya HOUARI / Salma MOULINE",
+    "supervisors": [
+      {
+        "name": "Soumaya HOUARI",
+        "memberId": "membre-houari-soumaya",
+        "role": "director"
+      },
+      {
+        "name": "Salma MOULINE",
+        "memberId": "membre-mouline-salma",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "ORHANOU Charaf",
     "year": 2025,
-    "supervision": "KARFA BEKALI"
-  },
-  {
-    "name": "OULD SENNI Hafsa",
-    "year": 2025,
-    "supervision": "KARFA BEKALI"
+    "supervision": "Younes KARFA BEKALI / Nouhayla El ANZOUL",
+    "supervisors": [
+      {
+        "name": "Younes KARFA BEKALI",
+        "memberId": "membre-karfa-bekali-younes",
+        "role": "director"
+      },
+      {
+        "name": "Nouhayla El ANZOUL",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "YADAOUI Aya",
     "year": 2025,
-    "supervision": "KARFA BEKALI"
+    "supervision": "Younes KARFA BEKALI",
+    "supervisors": [
+      {
+        "name": "Younes KARFA BEKALI",
+        "memberId": "membre-karfa-bekali-younes",
+        "role": "director"
+      }
+    ]
   },
   {
     "name": "ZAKRY Etayeb",
     "year": 2025,
-    "supervision": "KARFA BEKALI"
+    "supervision": "Younes KARFA BEKALI",
+    "supervisors": [
+      {
+        "name": "Younes KARFA BEKALI",
+        "memberId": "membre-karfa-bekali-younes",
+        "role": "director"
+      }
+    ]
   },
   {
     "name": "EL TAYEB Karima",
     "year": 2025,
-    "supervision": "LAANAYA"
-  },
-  {
-    "name": "ELKHIRAOUI Taha",
-    "year": 2025,
-    "supervision": "LOTFI/LAGHMATI"
+    "supervision": "Hicham LAANAYA",
+    "supervisors": [
+      {
+        "name": "Hicham LAANAYA",
+        "memberId": "membre-laanaya-hicham",
+        "role": "director"
+      }
+    ]
   },
   {
     "name": "HASSANI Maryeme",
     "year": 2025,
-    "supervision": "LOTFI"
-  },
-  {
-    "name": "TALEB Youness",
-    "year": 2025,
-    "supervision": "MEKOUAR"
-  },
-  {
-    "name": "EL ALIOUI Mohamed Reda",
-    "year": 2025,
-    "supervision": "MEKOUAR"
+    "supervision": "Dounia LOTFI",
+    "supervisors": [
+      {
+        "name": "Dounia LOTFI",
+        "memberId": "membre-lotfi-dounia",
+        "role": "director"
+      }
+    ]
   },
   {
     "name": "GRIMEL Dina",
     "year": 2025,
-    "supervision": "MINAOUI/AARAB"
+    "supervision": "Khalid MINAOUI / Zineb AARAB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Zineb AARAB",
+        "memberId": "membre-aarab-zineb",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "ALLAL Yahia",
     "year": 2025,
-    "supervision": "MINAOUI/AARAB"
+    "supervision": "Khalid MINAOUI / Zineb AARAB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Zineb AARAB",
+        "memberId": "membre-aarab-zineb",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "ETTAKIFI Houssam",
@@ -547,7 +865,19 @@
   {
     "name": "GAOUZI Fatima",
     "year": 2025,
-    "supervision": "MINAOUI/AARAB"
+    "supervision": "Khalid MINAOUI / Zineb AARAB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Zineb AARAB",
+        "memberId": "membre-aarab-zineb",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "EL HAROUI Khalil",
@@ -557,12 +887,41 @@
   {
     "name": "ZAOUI Yassine",
     "year": 2025,
-    "supervision": "MINAOUI/BELMAJDOUB"
+    "supervision": "Khalid MINAOUI / Hanae BELMAJDOUB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "MAKEA Lamya",
     "year": 2025,
-    "supervision": "MINAOUI/NAZIH"
+    "supervision": "Khalid MINAOUI / Marouane NAZIH / Ayoub LAHMIDI",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Marouane NAZIH",
+        "memberId": "membre-nazih-marouane",
+        "role": "coSupervisor"
+      },
+      {
+        "name": "Ayoub LAHMIDI",
+        "memberId": "membre-lahmidi-ayoub",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "OUAKRIM Noussaiba",
@@ -570,64 +929,150 @@
     "supervision": "MINAOUI/NAZIH"
   },
   {
-    "name": "EL GHAZOUANI Btissam",
-    "year": 2025,
-    "supervision": "MINAOUI/LAAROUSSI"
-  },
-  {
     "name": "LAOUAMRI Hamza",
     "year": 2025,
-    "supervision": "MOULINE"
+    "supervision": "Salma MOULINE / Safae CHERDAL",
+    "supervisors": [
+      {
+        "name": "Salma MOULINE",
+        "memberId": "membre-mouline-salma",
+        "role": "director"
+      },
+      {
+        "name": "Safae CHERDAL",
+        "memberId": "membre-cherdal-safae",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "SOUIHLA Choura",
     "year": 2025,
-    "supervision": "MOULINE/CHARDAL"
-  },
-  {
-    "name": "SAMHI Ferdaouss",
-    "year": 2025,
-    "supervision": "OUADOU/SAHBANI"
+    "supervision": "Salma MOULINE / Safae CHERDAL",
+    "supervisors": [
+      {
+        "name": "Salma MOULINE",
+        "memberId": "membre-mouline-salma",
+        "role": "director"
+      },
+      {
+        "name": "Safae CHERDAL",
+        "memberId": "membre-cherdal-safae",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "CHBIHI Zainab",
     "year": 2025,
-    "supervision": "RHOULAMI"
+    "supervision": "Khadija RHOULAMI",
+    "supervisors": [
+      {
+        "name": "Khadija RHOULAMI",
+        "memberId": "membre-rhoulami-khadija",
+        "role": "director"
+      }
+    ]
   },
   {
     "name": "OUAKMI Youssef",
     "year": 2025,
-    "supervision": "RZIZA/BELHAJEM"
-  },
-  {
-    "name": "OUJAOU Hiba",
-    "year": 2025,
-    "supervision": "RZIZA"
+    "supervision": "Mohammed RZIZA / Ikram BELHAJEM",
+    "supervisors": [
+      {
+        "name": "Mohammed RZIZA",
+        "memberId": "membre-rziza-mohammed",
+        "role": "director"
+      },
+      {
+        "name": "Ikram BELHAJEM",
+        "memberId": "membre-belhajem-ikram",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "AIT ALI MHAMED Saadia",
     "year": 2025,
-    "supervision": "BALLIHI"
+    "supervision": "Lahoucine BALLIHI / HAMZA BOUZID",
+    "supervisors": [
+      {
+        "name": "Lahoucine BALLIHI",
+        "memberId": "membre-ballihi-lahoucine",
+        "role": "director"
+      },
+      {
+        "name": "HAMZA BOUZID",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "DAFIR Brahim",
-    "year": 2025,
-    "supervision": "BALLIHI"
+    "year": 2026,
+    "supervision": "Lahoucine BALLIHI / Ikram BELHAJEM",
+    "supervisors": [
+      {
+        "name": "Lahoucine BALLIHI",
+        "memberId": "membre-ballihi-lahoucine",
+        "role": "director"
+      },
+      {
+        "name": "Ikram BELHAJEM",
+        "memberId": "membre-belhajem-ikram",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "EL HAMZI Saida",
     "year": 2025,
-    "supervision": "BALLIHI"
+    "supervision": "Lahoucine BALLIHI / Bouzid Hamza",
+    "supervisors": [
+      {
+        "role": "director",
+        "name": "Lahoucine BALLIHI",
+        "memberId": "membre-ballihi-lahoucine"
+      },
+      {
+        "role": "coSupervisor",
+        "name": "Bouzid Hamza"
+      }
+    ]
   },
   {
     "name": "BHIHI Meriem",
     "year": 2025,
-    "supervision": "MINAOUI/ROUIJEL"
+    "supervision": "Khalid MINAOUI / Awatif ROUIJEL",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Awatif ROUIJEL",
+        "memberId": "membre-rouijel-awatif",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "ARI Chaymaa",
     "year": 2025,
-    "supervision": "EL   AMRANI/HOUICHIME"
+    "supervision": "Younes EL AMRANI / Tarik HOUCHIM",
+    "supervisors": [
+      {
+        "name": "Younes EL AMRANI",
+        "memberId": "membre-el-amrani-younes",
+        "role": "director"
+      },
+      {
+        "name": "Tarik HOUCHIM",
+        "memberId": "membre-houchim-tarik",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "JRIRI Imane",
@@ -642,17 +1087,35 @@
   {
     "name": "MADANI Anass",
     "year": 2025,
-    "supervision": "HOUARI"
+    "supervision": "Soumaya HOUARI / Salma MOULINE",
+    "supervisors": [
+      {
+        "name": "Soumaya HOUARI",
+        "memberId": "membre-houari-soumaya",
+        "role": "director"
+      },
+      {
+        "name": "Salma MOULINE",
+        "memberId": "membre-mouline-salma",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "ATATRI Hicham",
     "year": 2025,
-    "supervision": "KARFA    BEKALI   / SAIDI"
-  },
-  {
-    "name": "ACHBAB Mohamed",
-    "year": 2025,
-    "supervision": "LOTFI"
+    "supervision": "Younes KARFA BEKALI / Rajaa SAIDI",
+    "supervisors": [
+      {
+        "name": "Younes KARFA BEKALI",
+        "memberId": "membre-karfa-bekali-younes",
+        "role": "director"
+      },
+      {
+        "name": "Rajaa SAIDI",
+        "role": "coSupervisor"
+      }
+    ]
   },
   {
     "name": "BEN SEFFAJ Widad",
@@ -662,11 +1125,954 @@
   {
     "name": "FRIHI Saad",
     "year": 2025,
-    "supervision": "MAHMOUDI"
+    "supervision": "Abdelhak Mahmoudi",
+    "supervisors": [
+      {
+        "name": "Abdelhak Mahmoudi",
+        "role": "director"
+      }
+    ]
   },
   {
-    "name": "KAISSER Cherki",
+    "name": "RAMI Mohammed",
+    "year": 2026,
+    "supervision": "Lahoucine BALLIHI",
+    "supervisors": [
+      {
+        "name": "Lahoucine BALLIHI",
+        "memberId": "membre-ballihi-lahoucine",
+        "role": "director"
+      }
+    ]
+  },
+  {
+    "name": "ZBADI Hanane",
+    "year": 2026,
+    "supervision": "El Houssaine EL RHALEB / Omkaltoume El Fatni",
+    "supervisors": [
+      {
+        "name": "El Houssaine EL RHALEB",
+        "memberId": "membre-el-rhaleb-el-houssaine",
+        "role": "director"
+      },
+      {
+        "name": "Omkaltoume El Fatni",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "HANZAZ Aya",
+    "year": 2026,
+    "supervision": "Khalid MINAOUI / Hanae BELMAJDOUB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "EL BACHIRI Abdessamad",
+    "year": 2026,
+    "supervision": "Mohammed EL HAZITI / Imane DAHA BELGHITI",
+    "supervisors": [
+      {
+        "name": "Mohammed EL HAZITI",
+        "memberId": "membre-el-haziti-mohammed",
+        "role": "director"
+      },
+      {
+        "name": "Imane DAHA BELGHITI",
+        "memberId": "membre-daha-belghiti-imane",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "SABI Houssame",
+    "year": 2026,
+    "supervision": "Ahmed DRISSI EL MALIANI",
+    "supervisors": [
+      {
+        "name": "Ahmed DRISSI EL MALIANI",
+        "memberId": "membre-drissi-el-maliani-ahmed",
+        "role": "director"
+      }
+    ]
+  },
+  {
+    "name": "HDAFA Mohamed",
+    "year": 2026,
+    "supervision": "Mohammed EL HASSOUNI",
+    "supervisors": [
+      {
+        "name": "Mohammed EL HASSOUNI",
+        "memberId": "membre-el-hassouni-mohammed",
+        "role": "director"
+      }
+    ]
+  },
+  {
+    "name": "MAMOR Mohamed",
+    "year": 2026,
+    "supervision": "Mohammed EL HAZITI / Imane DAHA BELGHITI",
+    "supervisors": [
+      {
+        "name": "Mohammed EL HAZITI",
+        "memberId": "membre-el-haziti-mohammed",
+        "role": "director"
+      },
+      {
+        "name": "Imane DAHA BELGHITI",
+        "memberId": "membre-daha-belghiti-imane",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "BELOUCH Ali",
     "year": 2025,
-    "supervision": "MINAOUI/BARA"
+    "supervision": "Khalid MINAOUI / Hanae BELMAJDOUB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "KHALMADANI Saad",
+    "year": 2026,
+    "supervision": "Khadija RHOULAMI",
+    "supervisors": [
+      {
+        "name": "Khadija RHOULAMI",
+        "memberId": "membre-rhoulami-khadija",
+        "role": "director"
+      }
+    ]
+  },
+  {
+    "name": "DOUAS Salah Eddine",
+    "year": 2026,
+    "supervision": "Mohammed RZIZA / Yahya BENKAOUZ",
+    "supervisors": [
+      {
+        "name": "Mohammed RZIZA",
+        "memberId": "membre-rziza-mohammed",
+        "role": "director"
+      },
+      {
+        "name": "Yahya BENKAOUZ",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "AIT FARS Adam",
+    "year": 2026,
+    "supervision": "El Houssaine EL RHALEB / Omkaltoume EL FATNI",
+    "supervisors": [
+      {
+        "name": "El Houssaine EL RHALEB",
+        "memberId": "membre-el-rhaleb-el-houssaine",
+        "role": "director"
+      },
+      {
+        "name": "Omkaltoume EL FATNI",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "BOUARGUAN Omar",
+    "year": 2026,
+    "supervision": "Mourad OUADOU",
+    "supervisors": [
+      {
+        "name": "Mourad OUADOU",
+        "memberId": "membre-ouadou-mourad",
+        "role": "director"
+      }
+    ]
+  },
+  {
+    "name": "BOUTALAT Hiba",
+    "year": 2026,
+    "supervision": "Lahoucine BALLIHI",
+    "supervisors": [
+      {
+        "name": "Lahoucine BALLIHI",
+        "memberId": "membre-ballihi-lahoucine",
+        "role": "director"
+      }
+    ]
+  },
+  {
+    "name": "LEBOUIT Sara",
+    "year": 2026,
+    "supervision": "Ahmed DRISSI EL MALIANI",
+    "supervisors": [
+      {
+        "name": "Ahmed DRISSI EL MALIANI",
+        "memberId": "membre-drissi-el-maliani-ahmed",
+        "role": "director"
+      }
+    ]
+  },
+  {
+    "name": "TAMIRA Roger",
+    "year": 2026,
+    "supervision": "Mourad OUADOU",
+    "supervisors": [
+      {
+        "name": "Mourad OUADOU",
+        "memberId": "membre-ouadou-mourad",
+        "role": "director"
+      }
+    ]
+  },
+  {
+    "name": "EZZERROUTI Salwa",
+    "year": 2026,
+    "supervision": "Khalid MINAOUI / Hanae BELMAJDOUB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "OUAOUICHE Mohammed",
+    "year": 2026,
+    "supervision": "Mourad OUADOU / Noureddine MOHTARAM",
+    "supervisors": [
+      {
+        "name": "Mourad OUADOU",
+        "memberId": "membre-ouadou-mourad",
+        "role": "director"
+      },
+      {
+        "name": "Noureddine MOHTARAM",
+        "memberId": "membre-mohtaram-noureddine",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "AFAF Hajar",
+    "year": 2026,
+    "supervision": "Khalid MINAOUI / Hanae BELMAJDOUB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "BEN KASSI Zakariya",
+    "year": 2026,
+    "supervision": "Soumaya HOUARI / Hanae BELMAJDOUB",
+    "supervisors": [
+      {
+        "name": "Soumaya HOUARI",
+        "memberId": "membre-houari-soumaya",
+        "role": "director"
+      },
+      {
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "BALADI Zoubair",
+    "year": 2026,
+    "supervision": "Younes KARFA BEKALI / hassan El majid",
+    "supervisors": [
+      {
+        "name": "Younes KARFA BEKALI",
+        "memberId": "membre-karfa-bekali-younes",
+        "role": "director"
+      },
+      {
+        "name": "hassan El majid",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "KASSAOUI Manal",
+    "year": 2026,
+    "supervision": "Khalid MINAOUI / Marouane NAZIH",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Marouane NAZIH",
+        "memberId": "membre-nazih-marouane",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "HAMAINA Ali",
+    "year": 2026,
+    "supervision": "Ikram BELHAJEM / Mohammed RZIZA",
+    "supervisors": [
+      {
+        "name": "Ikram BELHAJEM",
+        "role": "director",
+        "memberId": "membre-belhajem-ikram"
+      },
+      {
+        "name": "Mohammed RZIZA",
+        "role": "coSupervisor",
+        "memberId": "membre-rziza-mohammed"
+      }
+    ]
+  },
+  {
+    "name": "TAWIL Chaimaa",
+    "year": 2026,
+    "supervision": "Dounia LOTFI / Khawla ASMI",
+    "supervisors": [
+      {
+        "name": "Dounia LOTFI",
+        "memberId": "membre-lotfi-dounia",
+        "role": "director"
+      },
+      {
+        "name": "Khawla ASMI",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "MADROUNI Fatima Zahrae",
+    "year": 2026,
+    "supervision": "Khalid MINAOUI / Fadoua ATAA ALLAH",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Fadoua ATAA ALLAH",
+        "memberId": "membre-ataa-allah-fadoua",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "AIT BENADI Mouhcine",
+    "year": 2026,
+    "supervision": "Khalid MINAOUI / Samir BARA / Aniss KHALED",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Samir BARA",
+        "memberId": "membre-bara-samir",
+        "role": "coSupervisor"
+      },
+      {
+        "name": "Aniss KHALED",
+        "memberId": "membre-khaled-aniss",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "SEHLAOUI Achraf",
+    "year": 2026,
+    "supervision": "Dounia LOTFI",
+    "supervisors": [
+      {
+        "name": "Dounia LOTFI",
+        "memberId": "membre-lotfi-dounia",
+        "role": "director"
+      }
+    ]
+  },
+  {
+    "name": "BZIOUI Zakaria",
+    "year": 2025,
+    "supervision": "Khalid MINAOUI / Nissrine IBADAH",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Nissrine IBADAH",
+        "memberId": "membre-ibadah-nissrine",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "EL HLAFI Aya",
+    "year": 2026,
+    "supervision": "Khalid MINAOUI / Ayoub LAHMIDI",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Ayoub LAHMIDI",
+        "memberId": "membre-lahmidi-ayoub",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "LEKHAL Oussama",
+    "year": 2026,
+    "supervision": "Salma MOULINE / Safae CHERDAL",
+    "supervisors": [
+      {
+        "name": "Salma MOULINE",
+        "memberId": "membre-mouline-salma",
+        "role": "director"
+      },
+      {
+        "name": "Safae CHERDAL",
+        "memberId": "membre-cherdal-safae",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "BENAZZOUZ Yasmine",
+    "year": 2026,
+    "supervision": "Mohammed EL HASSOUNI",
+    "supervisors": [
+      {
+        "name": "Mohammed EL HASSOUNI",
+        "memberId": "membre-el-hassouni-mohammed",
+        "role": "director"
+      }
+    ]
+  },
+  {
+    "name": "HAMOUDAN Badreddine",
+    "year": 2026,
+    "supervision": "Mohammed EL HASSOUNI",
+    "supervisors": [
+      {
+        "name": "Mohammed EL HASSOUNI",
+        "memberId": "membre-el-hassouni-mohammed",
+        "role": "director"
+      }
+    ]
+  },
+  {
+    "name": "DAIEF Hayat",
+    "year": 2026,
+    "supervision": "Khalid MINAOUI / Hanae BELMAJDOUB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "RAHMOUNI Abdelhay",
+    "year": 2026,
+    "supervision": "Khalid MINAOUI / Asmae ELGHAZI",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Asmae ELGHAZI",
+        "memberId": "membre-elghazi-asmae",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "NZOBANTOU Emmanuel Hegire",
+    "year": 2023,
+    "supervision": "Mohammed EL HASSOUNI / Omari Mounir",
+    "supervisors": [
+      {
+        "name": "Mohammed EL HASSOUNI",
+        "memberId": "membre-el-hassouni-mohammed",
+        "role": "director"
+      },
+      {
+        "name": "Omari Mounir",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "RAFIQ Mohammed Amine",
+    "year": 2026,
+    "supervision": "Mohammed EL HAZITI / Imane DAHA BELGHITI",
+    "supervisors": [
+      {
+        "name": "Mohammed EL HAZITI",
+        "memberId": "membre-el-haziti-mohammed",
+        "role": "director"
+      },
+      {
+        "name": "Imane DAHA BELGHITI",
+        "memberId": "membre-daha-belghiti-imane",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "BUBERINTWARI Emery Patience",
+    "year": 2026,
+    "supervision": "Mohammed RZIZA / Ikram BELHAJEM",
+    "supervisors": [
+      {
+        "name": "Mohammed RZIZA",
+        "memberId": "membre-rziza-mohammed",
+        "role": "director"
+      },
+      {
+        "name": "Ikram BELHAJEM",
+        "memberId": "membre-belhajem-ikram",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "ATBIR Rihab",
+    "year": 2026,
+    "supervision": "Khalid MINAOUI / Hanae BELMAJDOUB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "LAHBEL Mohammed",
+    "year": 2025,
+    "supervision": "Khalid MINAOUI / Hanae BELMAJDOUB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "AIT LAHCEN Hassan",
+    "year": 2025,
+    "supervision": "Khalid MINAOUI / Hanae BELMAJDOUB",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "ROUIJEL Hamza",
+    "year": 2026,
+    "supervision": "Ahmed DRISSI EL MALIANI",
+    "supervisors": [
+      {
+        "name": "Ahmed DRISSI EL MALIANI",
+        "memberId": "membre-drissi-el-maliani-ahmed",
+        "role": "director"
+      }
+    ]
+  },
+  {
+    "name": "EL FILA Oussama",
+    "year": 2025,
+    "supervision": "Younes EL AMRANI / Tarik HOUCHIM",
+    "supervisors": [
+      {
+        "name": "Younes EL AMRANI",
+        "memberId": "membre-el-amrani-younes",
+        "role": "director"
+      },
+      {
+        "name": "Tarik HOUCHIM",
+        "memberId": "membre-houchim-tarik",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "HASSAR Ilhame",
+    "year": 2026,
+    "supervision": "Khalid MINAOUI / Mohammed EL HAZITI",
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Mohammed EL HAZITI",
+        "memberId": "membre-el-haziti-mohammed",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "NID SAID Khadija",
+    "year": 2025,
+    "supervision": "Ahmed DRISSI EL MALIANI",
+    "supervisors": [
+      {
+        "name": "Ahmed DRISSI EL MALIANI",
+        "memberId": "membre-drissi-el-maliani-ahmed",
+        "role": "director"
+      }
+    ]
+  },
+  {
+    "name": "ELADILA Noura",
+    "year": 2025,
+    "supervision": "Ahmed DRISSI EL MALIANI / Zakaria MOHAMMADI",
+    "supervisors": [
+      {
+        "name": "Ahmed DRISSI EL MALIANI",
+        "memberId": "membre-drissi-el-maliani-ahmed",
+        "role": "director"
+      },
+      {
+        "name": "Zakaria MOHAMMADI",
+        "memberId": "membre-mohammadi-zakaria",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "NEFZI Salma",
+    "year": 2026,
+    "supervision": "Younes KARFA BEKALI / Kaoutar Elhandri",
+    "supervisors": [
+      {
+        "name": "Younes KARFA BEKALI",
+        "memberId": "membre-karfa-bekali-younes",
+        "role": "director"
+      },
+      {
+        "name": "Kaoutar Elhandri",
+        "role": "coSupervisor"
+      }
+    ]
+  },
+  {
+    "name": "CHERKAOUI Chaimae",
+    "year": 2026,
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "El Houssaine EL RHALEB",
+        "memberId": "membre-el-rhaleb-el-houssaine",
+        "role": "director"
+      },
+      {
+        "name": "Hanae BELMAJDOUB",
+        "memberId": "membre-belmajdoub-hanae",
+        "role": "coSupervisor"
+      }
+    ],
+    "supervision": "Khalid MINAOUI / El Houssaine EL RHALEB / Hanae BELMAJDOUB"
+  },
+  {
+    "name": "YAHDI Hiba",
+    "year": 2026,
+    "supervisors": [
+      {
+        "name": "Mohammed RZIZA",
+        "memberId": "membre-rziza-mohammed",
+        "role": "director"
+      },
+      {
+        "name": "Ahlam berkani",
+        "role": "coSupervisor"
+      }
+    ],
+    "supervision": "Mohammed RZIZA / Ahlam berkani"
+  },
+  {
+    "name": "MOUNIR IDRISSI Youssef",
+    "year": 2026,
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid",
+        "role": "director"
+      },
+      {
+        "name": "Awatif ROUIJEL",
+        "memberId": "membre-rouijel-awatif",
+        "role": "coSupervisor"
+      }
+    ],
+    "supervision": "Khalid MINAOUI / Awatif ROUIJEL"
+  },
+  {
+    "name": "EL HARROUTI Zakaria",
+    "year": 2026,
+    "supervisors": [
+      {
+        "name": "Lahoucine BALLIHI",
+        "memberId": "membre-ballihi-lahoucine",
+        "role": "director"
+      }
+    ],
+    "supervision": "Lahoucine BALLIHI"
+  },
+  {
+    "name": "BAKLOUL Mohamed",
+    "year": null,
+    "supervisors": [
+      {
+        "name": "anaya mohamed",
+        "role": "director"
+      },
+      {
+        "name": "Aniss KHALED",
+        "memberId": "membre-khaled-aniss",
+        "role": "coSupervisor"
+      }
+    ],
+    "supervision": "anaya mohamed / Aniss KHALED"
+  },
+  {
+    "name": "LAMNAOUAR Abdelkabir",
+    "year": 2026,
+    "supervisors": [
+      {
+        "name": "Ahmed DRISSI EL MALIANI",
+        "memberId": "membre-drissi-el-maliani-ahmed",
+        "role": "director"
+      }
+    ],
+    "supervision": "Ahmed DRISSI EL MALIANI"
+  },
+  {
+    "name": "AHBIBA Nabila",
+    "year": 2026,
+    "supervisors": [
+      {
+        "name": "Khadija RHOULAMI",
+        "memberId": "membre-rhoulami-khadija",
+        "role": "director"
+      },
+      {
+        "name": "Khalid QBOUCHE",
+        "memberId": "membre-qbouche-khalid",
+        "role": "coSupervisor"
+      }
+    ],
+    "supervision": "Khadija RHOULAMI / Khalid QBOUCHE"
+  },
+  {
+    "name": "DJIBO ALHASSANE Ridwane",
+    "year": null,
+    "supervisors": [
+      {
+        "name": "Mohammed EL HASSOUNI",
+        "role": "director",
+        "memberId": "membre-el-hassouni-mohammed"
+      },
+      {
+        "name": "Khadija El Azhari",
+        "role": "coSupervisor"
+      }
+    ],
+    "supervision": "Mohammed EL HASSOUNI / Khadija El Azhari"
+  },
+  {
+    "name": "CHADADI Zakaria",
+    "year": 2026,
+    "supervisors": [
+      {
+        "name": "Dounia LOTFI",
+        "role": "director",
+        "memberId": "membre-lotfi-dounia"
+      }
+    ],
+    "supervision": "Dounia LOTFI"
+  },
+  {
+    "name": "EL AIDI Zakariae",
+    "year": 2025,
+    "supervisors": [
+      {
+        "name": "Mohammed EL HASSOUNI",
+        "role": "director",
+        "memberId": "membre-el-hassouni-mohammed"
+      }
+    ],
+    "supervision": "Mohammed EL HASSOUNI"
+  },
+  {
+    "name": "HAOUATE Fatima-Zahra",
+    "year": 2026,
+    "supervisors": [
+      {
+        "name": "Khalid MINAOUI",
+        "role": "director",
+        "memberId": "membre-minaoui-khalid"
+      },
+      {
+        "name": "Samir BARA",
+        "role": "coSupervisor",
+        "memberId": "membre-bara-samir"
+      },
+      {
+        "name": "Aniss KHALED",
+        "role": "coSupervisor",
+        "memberId": "membre-khaled-aniss"
+      }
+    ],
+    "supervision": "Khalid MINAOUI / Samir BARA / Aniss KHALED"
+  },
+  {
+    "name": "EL GHIOUAN Ansam",
+    "year": 2025,
+    "supervisors": [
+      {
+        "name": "Khadija RHOULAMI",
+        "role": "director",
+        "memberId": "membre-rhoulami-khadija"
+      },
+      {
+        "name": "Khalid QBOUCHE",
+        "role": "coSupervisor",
+        "memberId": "membre-qbouche-khalid"
+      }
+    ],
+    "supervision": "Khadija RHOULAMI / Khalid QBOUCHE"
+  },
+  {
+    "name": "SALMAN Nadir",
+    "year": 2026,
+    "supervisors": [
+      {
+        "name": "Khadija RHOULAMI",
+        "role": "director",
+        "memberId": "membre-rhoulami-khadija"
+      }
+    ],
+    "supervision": "Khadija RHOULAMI"
+  },
+  {
+    "name": "QADDOUR Mariem",
+    "year": 2022,
+    "supervisors": [
+      {
+        "role": "director",
+        "name": "Khalid MINAOUI",
+        "memberId": "membre-minaoui-khalid"
+      },
+      {
+        "role": "coSupervisor",
+        "name": "Yassine BENJELLOUNE TOUIMI",
+        "memberId": "membre-benjelloune-touimi-yassine"
+      }
+    ],
+    "supervision": "Khalid MINAOUI / Yassine BENJELLOUNE TOUIMI"
+  },
+  {
+    "name": "DEKPE Bernard",
+    "year": 2025,
+    "supervisors": [
+      {
+        "role": "director",
+        "name": "Mohammed EL HASSOUNI",
+        "memberId": "membre-el-hassouni-mohammed"
+      }
+    ],
+    "supervision": "Mohammed EL HASSOUNI"
+  },
+  {
+    "name": "ELHARROUCHI Hamza",
+    "year": 2025,
+    "supervisors": [
+      {
+        "role": "director",
+        "name": "Khadija RHOULAMI",
+        "memberId": "membre-rhoulami-khadija"
+      }
+    ],
+    "supervision": "Khadija RHOULAMI"
   }
 ]

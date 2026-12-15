@@ -1,10 +1,31 @@
 [
   {
+    "src": "assets/manifestations/accueil-doctorants-2026.webp",
+    "scope": "national",
+    "caption": "Photo de groupe de la journée d’accueil des doctorants du LRIT · 5 décembre 2026",
+    "poster": false,
+    "conferenceId": "accueil-doctorants-2026"
+  },
+  {
     "src": "assets/manifestations/awards/sca-2026-best-presentation.jpg",
     "scope": "distinction",
     "caption": "Best Presentation Award · SCA’26 · Leila Boukhris · Marouane Nazih · Ayoub Lahmidi · Khalid Minaoui",
     "poster": false,
     "awardId": "presentation-sca-2026"
+  },
+  {
+    "src": "assets/manifestations/awards/icath-2026-charaf-orhanou.webp",
+    "caption": "Charaf Orhanou · Best Paper Award — ICATH 2026",
+    "scope": "distinction",
+    "poster": false,
+    "awardId": "bestpaper-icath-2026"
+  },
+  {
+    "src": "assets/manifestations/awards/icath-2026-doha-boukhanni.webp",
+    "caption": "Doha Boukhanni · Best Paper Award — ICATH 2026",
+    "scope": "distinction",
+    "poster": false,
+    "awardId": "bestpaper-icath-2026-doha"
   },
   {
     "src": "assets/manifestations/rapport-p293-1.webp",

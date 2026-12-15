@@ -33,17 +33,44 @@
   {
     "id": "bestpaper-icath-2026",
     "category": "bestpaper",
-    "title": "Best Paper Awards — ICATH 2026",
+    "title": "Best Paper Award — Charaf Orhanou · ICATH 2026",
     "result": "Best Paper Award",
-    "person": "Charaf Orhanou · Doha Boukhanni",
+    "person": "Charaf Orhanou",
     "date": "2026",
     "year": 2026,
     "place": "ICATH 2026",
-    "image": null,
+    "image": "assets/manifestations/awards/icath-2026-charaf-orhanou.webp",
     "short": "ICATH 2026",
-    "description": "Charaf Orhanou et Doha Boukhanni sont distingués à ICATH 2026 pour leurs contributions scientifiques.",
+    "description": "Charaf Orhanou a reçu un Best Paper Award à ICATH 2026.",
     "sourceKind": "lab-update",
-    "sortDate": "2026-07-15"
+    "sortDate": "2026-07-15",
+    "awardPhotos": [
+      {
+        "src": "assets/manifestations/awards/icath-2026-charaf-orhanou.webp",
+        "caption": "Charaf Orhanou · Best Paper Award — ICATH 2026"
+      }
+    ]
+  },
+  {
+    "id": "bestpaper-icath-2026-doha",
+    "category": "bestpaper",
+    "title": "Best Paper Award — Doha Boukhanni · ICATH 2026",
+    "result": "Best Paper Award",
+    "person": "Doha Boukhanni",
+    "date": "2026",
+    "year": 2026,
+    "place": "ICATH 2026",
+    "image": "assets/manifestations/awards/icath-2026-doha-boukhanni.webp",
+    "short": "ICATH 2026",
+    "description": "Doha Boukhanni a reçu un Best Paper Award à ICATH 2026.",
+    "sourceKind": "lab-update",
+    "sortDate": "2026-07-15",
+    "awardPhotos": [
+      {
+        "src": "assets/manifestations/awards/icath-2026-doha-boukhanni.webp",
+        "caption": "Doha Boukhanni · Best Paper Award — ICATH 2026"
+      }
+    ]
   },
   {
     "id": "pitch-mecom-2026",

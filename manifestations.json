@@ -1,5 +1,21 @@
 [
   {
+    "id": "accueil-doctorants-2026",
+    "scope": "national",
+    "title": "Journée d’accueil des doctorants de première année du LRIT",
+    "date": "5 décembre 2026",
+    "year": 2026,
+    "place": "Faculté des Sciences, Université Mohammed V de Rabat",
+    "kind": "Journée d’accueil doctoral",
+    "image": "assets/manifestations/accueil-doctorants-2026-affiche.webp",
+    "images": [],
+    "short": "Journée d’accueil des doctorants de première année du LRIT",
+    "description": "Le LRIT a accueilli ses doctorantes et doctorants de première année pour leur présenter le laboratoire, échanger sur le parcours doctoral et leur permettre de rencontrer les autres doctorants. Le laboratoire remercie les participantes et participants ainsi que les doctorantes et doctorants qui ont contribué à l’animation de la journée.",
+    "sortDate": "2026-12-05",
+    "sourceKind": "lab-update",
+    "poster": true
+  },
+  {
     "id": "icath-2026",
     "scope": "international",
     "series": "ICATH",
