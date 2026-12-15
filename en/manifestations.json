@@ -1,5 +1,21 @@
 [
   {
+    "id": "accueil-doctorants-2026",
+    "scope": "national",
+    "title": "LRIT welcome day for first-year PhD students",
+    "date": "5 December 2026",
+    "year": 2026,
+    "place": "Faculty of Sciences, Mohammed V University in Rabat",
+    "kind": "Doctoral welcome day",
+    "image": "../assets/manifestations/accueil-doctorants-2026-affiche.webp",
+    "images": [],
+    "short": "LRIT welcome day for first-year PhD students",
+    "description": "The LRIT welcomed its first-year PhD students to introduce the laboratory, discuss the doctoral programme and give new students a chance to meet fellow doctoral researchers. The laboratory thanks all participants and the doctoral students who helped run the event.",
+    "sortDate": "2026-12-05",
+    "sourceKind": "lab-update",
+    "poster": true
+  },
+  {
     "id": "icath-2026",
     "scope": "international",
     "series": "ICATH",

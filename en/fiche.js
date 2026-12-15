@@ -1,7 +1,9 @@
-import {loadPeople, labels, normalize, escapeHTML, profileURL} from './personnes.js';
+import {thesisLabels, defenseDate, thesisOrder} from '../thesis-details.js';
+import {compareDoctorants, loadPeople, labels, normalize, escapeHTML, profileURL} from './personnes.js';
 
 const container = document.querySelector('#member-profile');
-const id = new URLSearchParams(location.search).get('id') || container.dataset.profileId;
+const requestedId = new URLSearchParams(location.search).get('id') || container.dataset.profileId;
+const id = requestedId === 'membre-el-maliani-drssi-ahmed' ? 'membre-drissi-el-maliani-ahmed' : requestedId;
 const grades = {
   PES: 'Professeur de l’enseignement supérieur',
   MCH: 'Maître de conférences habilité',
@@ -12,6 +14,26 @@ const grades = {
 
 function supervisorKey(name) {
   return normalize(name).replace(/[^a-z0-9]/g, '');
+}
+
+const supervisorAliases = {
+  elmaliani: 'drissielmaliani',
+  chardal: 'cherdal',
+  elhazti: 'elhaziti',
+  houichime: 'houchim',
+  ataalah: 'ataaallah'
+};
+
+function findSupervisor(name, people) {
+  const key = supervisorKey(name);
+  if (!key) return undefined;
+  const resolvedKey = supervisorAliases[key] || key;
+  const matches = people.filter(member => member.statut !== 'doctorant' && [
+    member.nom,
+    member.name,
+    member.displayName
+  ].some(candidate => supervisorKey(candidate) === resolvedKey));
+  return matches.length === 1 ? matches[0] : undefined;
 }
 
 function externalLink(link) {
@@ -43,33 +65,72 @@ try {
       ['Année d’inscription', person.year]
     ].filter(([, value]) => value);
 
-    const supervisors = person.supervision ? person.supervision.split('/').map(name => {
-      const cleanName = name.trim().replace(/\s+/g, ' ');
-      const matches = people.filter(member => member.statut !== 'doctorant' && supervisorKey(member.nom) === supervisorKey(cleanName));
-      return matches.length === 1
-        ? `<a href="${profileURL(matches[0])}">${escapeHTML(matches[0].displayName)}</a>`
-        : escapeHTML(cleanName);
-    }).join(' / ') : '';
+    const supervisionRoles = {director: 'Thesis director', coSupervisor: 'Co-supervisor'};
+    function supervisionOf(student) {
+      if (student.supervisors?.length) return student.supervisors;
+      return (student.supervision || '').split('/').map(name => name.trim().replace(/\s+/g, ' '))
+        .filter(Boolean).map(name => ({name, memberId: findSupervisor(name, people)?.id}));
+    }
+    const supervisors = supervisionOf(person).map(supervisor => {
+      const match = people.find(candidate => candidate.id === supervisor.memberId);
+      const name = escapeHTML(match?.displayName || supervisor.name);
+      const link = match ? `<a href="${profileURL(match)}">${name}</a>` : name;
+      return supervisor.role ? `${supervisionRoles[supervisor.role]} · ${link}` : link;
+    }).join('<br>');
 
     const students = person.statut !== 'doctorant' ? people.filter(student =>
-      student.statut === 'doctorant' && (student.supervision || '').split('/').some(name => supervisorKey(name) === supervisorKey(person.nom))
-    ) : [];
+      student.statut === 'doctorant' && supervisionOf(student).some(
+        supervisor => supervisor.memberId === person.id
+      )
+    ).sort(compareDoctorants) : [];
+    const defended = person.statut === 'doctorant' ? [] : await fetch('theses.json')
+      .then(response => {
+        if (!response.ok) throw Error('Thesis list unavailable');
+        return response.json();
+      }).then(theses => theses.filter(thesis => thesis.type === 'Doctorat' &&
+        [...(thesis.directors || []), ...(thesis.coDirectors || []), ...(thesis.coSupervisors || [])]
+          .some(supervisor => supervisor.memberId === person.id)).sort(thesisOrder))
+      .catch(() => null);
+    const defendedSection = person.statut === 'doctorant' ? '' : `
+      <section id="theses-soutenues"><h2>${thesisLabels.defended}</h2>
+        ${defended?.length ? `<ul class="profile-students">${defended.map(thesis => {
+          const roles = [
+            [thesisLabels.director, thesis.directors],
+            [thesisLabels.coDirector, thesis.coDirectors],
+            [thesisLabels.coSupervisor, thesis.coSupervisors]
+          ].flatMap(([label, supervisors]) => (supervisors || [])
+            .filter(supervisor => supervisor.memberId === person.id)
+            .map(() => label));
+          return `<li><a href="theses.html?q=${encodeURIComponent(thesis.name)}">${escapeHTML(thesis.name)}</a>
+            <span>${escapeHTML(defenseDate(thesis))} · ${escapeHTML(roles.join(' / '))}</span></li>`;
+        }).join('')}</ul>` : `<p>${defended ? thesisLabels.empty : thesisLabels.unavailable}</p>`}
+      </section>`;
+    const thesisProject = person.thesisTitle
+      ? `<section><h2>Thesis project</h2><p data-original-language="true"><strong>${escapeHTML(person.thesisTitle)}</strong></p>${person.researchAxis ? `<p>Research area · <span data-original-language="true">${escapeHTML(person.researchAxis)}</span></p>` : ''}</section>`
+      : '';
     const searchName = person.nom || person.name;
     const research = person.specialties?.length
       ? `<h3>Spécialités</h3><ul class="profile-topics">${person.specialties.map(topic => `<li>${escapeHTML(topic)}</li>`).join('')}</ul>`
       : '';
     const publications = person.publications?.length
-      ? `<h3>Sélection de publications</h3><div class="profile-publications" data-original-language="true">${person.publications.map(publication => `<article><small>${escapeHTML(publication.journal)} · ${escapeHTML(publication.year)}</small><h4>${escapeHTML(publication.title)}</h4><p>${escapeHTML(publication.authors)}</p>${externalLink({label: 'Consulter la publication', url: publication.url})}</article>`).join('')}</div>`
-      : '';
+      ? `<h3>${escapeHTML(person.publicationHeading || (person.statut === 'doctorant' ? 'Publications in Scopus' : 'Recent publications'))}</h3><div class="profile-publications" data-original-language="true">${person.publications.map(publication => `<article><small>${[publication.journal, publication.year].filter(Boolean).map(escapeHTML).join(' · ')}</small><h4>${escapeHTML(publication.title)}</h4>${publication.authors ? `<p>${escapeHTML(publication.authors)}</p>` : ''}${externalLink({label: 'View publication', url: publication.url})}</article>`).join('')}</div>`
+      : person.statut === 'doctorant' ? '' : '<p>No publications could be matched to this profile in the available sources.</p>';
 
     container.innerHTML = `
       <div class="breadcrumb"><a href="index.html">Accueil</a><span>/</span><a href="membres.html#${group}">${escapeHTML(category)}</a><span>/</span>${escapeHTML(person.displayName)}</div>
       <header class="profile-heading">${photo}<div><p class="profile-category">${escapeHTML(category)} · LRIT</p><h1>${escapeHTML(person.displayName)}</h1>${grade ? `<p class="profile-grade">${escapeHTML(grade)}</p>` : ''}<p>${escapeHTML(person.etablissement || '')}</p></div></header>
       <div class="profile-columns"><aside class="profile-identity"><h2>Informations</h2><dl>${information.map(([label, value]) => `<dt>${escapeHTML(label)}</dt><dd>${escapeHTML(value)}</dd>`).join('')}${supervisors ? `<dt>Encadrement</dt><dd>${supervisors}</dd>` : ''}</dl><a class="text-link" href="membres.html#${group}">Retour à l’annuaire →</a></aside>
       <div class="profile-content">
-        <section><h2>Présentation</h2>${person.presentation?.length ? person.presentation.map(text => `<p>${escapeHTML(text)}</p>`).join('') : `<p>${escapeHTML(person.displayName)} est ${category.toLowerCase()} du LRIT${person.year ? ', avec une inscription en ' + escapeHTML(person.year) : ''}.</p>`}</section>
+        ${thesisProject}
+        <section><h2>Présentation</h2>${person.presentation?.length ? person.presentation.map(text => `<p${person.thesisTitle ? ' data-original-language="true"' : ''}>${escapeHTML(text)}</p>`).join('') : `<p>${escapeHTML(person.displayName)} est ${category.toLowerCase()} du LRIT${person.year ? ', avec une inscription en ' + escapeHTML(person.year) : ''}.</p>`}</section>
         <section><h2>Recherche et publications</h2>${research}<a class="button secondary" href="publications.html?q=${encodeURIComponent(searchName)}">Rechercher des références dans les publications du LRIT ↗</a>${person.links?.length ? `<h3>Profils et sites scientifiques</h3><div class="profile-scientific-links">${person.links.map(externalLink).join('')}</div>` : ''}${publications}</section>
-        ${students.length ? `<section><h2>Encadrement doctoral</h2><ul class="profile-students">${students.map(student => `<li><a href="${profileURL(student)}">${escapeHTML(student.name)}</a><span>Inscription ${escapeHTML(student.year)}</span></li>`).join('')}</ul></section>` : ''}
+        ${person.statut !== 'doctorant' ? `<section id="encadrement-doctoral"><h2>Doctoral supervision</h2>
+          ${students.length ? `<ul class="profile-students">${students.map(student => {
+            const role = supervisionRoles[supervisionOf(student).find(supervisor => supervisor.memberId === person.id)?.role];
+            return `<li><a href="${profileURL(student)}">${escapeHTML(student.name)}</a>${student.year ? `<span>Enrolled in ${escapeHTML(student.year)}</span>` : ''}${role ? `<span>${role}</span>` : ''}</li>`;
+          }).join('')}</ul>` : '<p>No doctoral supervision is listed in the directory.</p>'}
+        </section>` : ''}
+        ${defendedSection}
       </div></div>`;
   }
 } catch (error) {

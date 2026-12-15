@@ -21,6 +21,12 @@ export function profileURL(person) {
   return 'membre.html?id=' + encodeURIComponent(person.id);
 }
 
+export function compareDoctorants(a, b) {
+  const yearA = Number.parseInt(a.year, 10) || 0;
+  const yearB = Number.parseInt(b.year, 10) || 0;
+  return yearB - yearA || a.name.localeCompare(b.name, 'en', {sensitivity: 'base'});
+}
+
 export async function loadPeople() {
   const filenames = ['membres.json', 'doctorants.json', 'profils.json'];
   const [members, students, profiles] = await Promise.all(filenames.map(async filename => {

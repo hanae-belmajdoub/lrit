@@ -3,133 +3,332 @@
     "name": "Hadri Habiba",
     "title": "Contribution to vehicular network security: study and detection of Sybil attacks",
     "year": 2026,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Mourad Ouadou",
+        "memberId": "membre-ouadou-mourad"
+      }
+    ],
+    "defenseDate": "2026-10-03"
   },
   {
     "name": "Lafhel Majda",
     "title": "Movie Genre Classification and Similarity Analysis Using Complex Networks and Graph Deep Learning",
     "year": 2026,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "EL HASSOUNI Mohammed",
+        "memberId": "membre-el-hassouni-mohammed"
+      }
+    ],
+    "defenseDate": "2026-09-26"
   },
   {
     "name": "Bendahmane Nada",
     "title": "Detection of influential actors in social networks",
     "year": 2026,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "LOTFI Dounia",
+        "memberId": "membre-lotfi-dounia"
+      }
+    ],
+    "defenseDate": "2026-09-12"
   },
   {
     "name": "Ange Gabriel Belinga",
     "title": "Knowledge Distillation for Artificial Intelligence-Based Urban Sprawl Prediction",
     "year": 2026,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "EL HAZITI Mohammed",
+        "memberId": "membre-el-haziti-mohammed"
+      }
+    ],
+    "defenseDate": "2026-07-01"
   },
   {
     "name": "Laazoufi Abdelouahed",
     "title": "3D point cloud quality assessment: hybrid deep learning methods based on perceptual and structural approaches",
     "year": 2026,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "EL HASSOUNI Mohammed",
+        "memberId": "membre-el-hassouni-mohammed"
+      }
+    ],
+    "defenseDate": "2026-04-26"
   },
   {
     "name": "Bouzaidi Tiali Amine",
     "title": "Study and development of a hybrid vehicular network for augmented perception in autonomous vehicles",
     "year": 2026,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2026-02-13",
+    "directors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      },
+      {
+        "name": "Atika Rivenq"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Mourad Ouadou",
+        "memberId": "membre-ouadou-mourad"
+      },
+      {
+        "name": "Yassin El Hillali"
+      }
+    ]
   },
   {
     "name": "Bourbia Salima",
     "title": "Deep Learning for 3D Point Cloud Quality Assessment : From Projections to PointBased Methods",
     "year": 2026,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Mohammed El Hassouni",
+        "memberId": "membre-el-hassouni-mohammed"
+      }
+    ],
+    "defenseDate": "2026-02-07"
   },
   {
     "name": "Sadiki Siham",
     "title": "Artificial intelligence for mobility modeling and optimizing trajectory planning using deep learning and adaptive clustering for autonomous systems",
     "year": 2025,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2025-12-13",
+    "directors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Nisrine Ibadah",
+        "memberId": "membre-ibadah-nissrine"
+      }
+    ]
   },
   {
     "name": "Ait El Haj Youssef",
     "title": "Preparation and physicochemical characterisation of doped spinel ferrite-based nanomaterials for nanotechnology applications",
     "year": 2025,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "MINAOUI Khalid",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ],
+    "defenseDate": "2025-10-18"
   },
   {
     "name": "Ibniaich Mohamed",
     "title": "Study of the effects of Hf4+ and La3+ doping on the structural, morphological and magnetic properties of cobalt ferrite (CoFe2O4) and Co–Mg ferrite nanoparticles for industrial applications",
     "year": 2025,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "MINAOUI Khalid",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ],
+    "defenseDate": "2025-11-01"
   },
   {
     "name": "Bouzid Hamza",
     "title": "Generative AI for Modeling Spatiotemporal Dynamics in 2D/3D Human Emotions and Actions : Analysis and Synthesis",
     "year": 2024,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2024-12-18",
+    "directors": [
+      {
+        "name": "Lahoucine Ballihi",
+        "memberId": "membre-ballihi-lahoucine"
+      }
+    ]
   },
   {
     "name": "Qbouche Khalid",
     "title": "Modelling and simulation of daily urban mobility using multi-agent systems, Bayesian networks and machine learning",
     "year": 2024,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2024-10-26",
+    "directors": [
+      {
+        "name": "Khadija Rhoulami",
+        "memberId": "membre-rhoulami-khadija"
+      }
+    ]
   },
   {
     "name": "Sabri Mohammed",
     "title": "Complex networks and artificial intelligence",
     "year": 2024,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "EL HASSOUNI Mohammed",
+        "memberId": "membre-el-hassouni-mohammed",
+        "provisional": true
+      }
+    ],
+    "defenseDate": "2024-02-03"
   },
   {
-    "name": "Benabdllah Fatima-zahra",
-    "title": "Machine and Deep Learning-based Approaches for Autism Spectrum Discover Identification",
+    "name": "Fatima Zahra Benabdallah",
+    "title": "Machine and Deep Learning based Approaches for Autism Spectrum Disorder Identification",
     "year": 2023,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2023-12-08",
+    "directors": [
+      {
+        "name": "Mohammed El Hassouni",
+        "memberId": "membre-el-hassouni-mohammed"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Ahmed Drissi El Maliani",
+        "memberId": "membre-drissi-el-maliani-ahmed"
+      }
+    ],
+    "sourceUrl": "https://toubkal.imist.ma/server/api/core/bitstreams/216c0d21-dafd-4c67-90d6-d0a69f0ba6a3/content#page=1"
   },
   {
     "name": "Belmajdoub Hanae",
     "title": "Artificial Intelligence Techniques for Automatic Segmentation and Characterization of the Coastal Upwelling System",
     "year": 2023,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2023-12-02",
+    "directors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ]
   },
   {
     "name": "Meddad Majdouline",
     "title": "Deep learning for facial identification: contributions to improving reliability and extending its use",
     "year": 2023,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "RZIZA Mohammed",
+        "memberId": "membre-rziza-mohammed",
+        "provisional": true
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "MIKRAM",
+        "memberId": "membre-mikram-mounia",
+        "provisional": true
+      }
+    ],
+    "defenseDate": "2023-07-22"
   },
   {
-    "name": "Aboutaiba Ibrahim",
+    "name": "Aboutaiba Brahim",
     "title": "Automatic design of parallel metaheuristics",
     "year": 2023,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Belaïd Ahiod"
+      }
+    ]
   },
   {
     "name": "Amghar Souad",
     "title": "Contributions to large-scale data integration in the Big Data context",
     "year": 2023,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Salma Mouline",
+        "memberId": "membre-mouline-salma"
+      }
+    ],
+    "defenseDate": "2023-07-22"
   },
   {
     "name": "Mafamane Rachid",
     "title": "An anti-collision protocol for the MAC layer in RFID sensor networks",
     "year": 2023,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2023-02-25",
+    "directors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Mourad Ouadou",
+        "memberId": "membre-ouadou-mourad"
+      }
+    ]
   },
   {
-    "name": "Nacer Yassine",
+    "name": "Nasser Yassine",
     "title": "Enhanced Deep Neural Networks for Early Diagnosis of Knee Osteoarthritis",
     "year": 2023,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "EL HASSOUNI Mohammed",
+        "memberId": "membre-el-hassouni-mohammed",
+        "provisional": true
+      }
+    ],
+    "defenseDate": "2023-03-20"
   },
   {
     "name": "Belaiche Yassine",
     "title": "Preparation and characterisation of ferrite nanoparticles for miniature antenna applications",
     "year": 2022,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2022-05-14",
+    "directors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ]
   },
   {
     "name": "Al Saidi Ibtissam",
     "title": "Machine learning applied to textured data analysis using local binary patterns",
     "year": 2022,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2022-09-17",
+    "directors": [
+      {
+        "name": "Mohammed Rziza",
+        "memberId": "membre-rziza-mohammed"
+      }
+    ]
   },
   {
     "name": "Benlakhdar Said",
@@ -141,169 +340,498 @@
     "name": "El Mettiti Abderrahmane",
     "title": "Contributions to spectral resource optimisation in sixth-generation networks",
     "year": 2022,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2022-12-17",
+    "directors": [
+      {
+        "name": "Mohammed Oumsis"
+      }
+    ]
   },
   {
     "name": "Touijer Bothaina",
     "title": "Formal analysis of communication protocols for wireless body sensor networks",
     "year": 2022,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2022-12-23",
+    "directors": [
+      {
+        "name": "Salma Mouline",
+        "memberId": "membre-mouline-salma"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Yann Ben Maïssa"
+      }
+    ],
+    "sourceUrl": "https://toubkal.imist.ma/bitstream/handle/123456789/33357/th%C3%A8se.pdf?sequence=1#page=1"
   },
   {
     "name": "Ayoub Jibouni",
     "title": "Link prediction using local structures, machine learning classifiers and node centralities in large scale complex Networks",
     "year": 2022,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2022-12-02",
+    "directors": [
+      {
+        "name": "Ahmed Hammouch",
+        "memberId": "membre-hammouch-ahmed"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Dounia Lotfi",
+        "memberId": "membre-lotfi-dounia"
+      }
+    ]
   },
   {
     "name": "Fatima-Zahra El Biach",
     "title": "Data science : Deep learning for multipurpose applications",
     "year": 2022,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2022-11-04",
+    "directors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Hicham Laanaya",
+        "memberId": "membre-laanaya-hicham"
+      }
+    ]
   },
   {
     "name": "Zineb EL Abidi",
     "title": "Fusing multimodal satellite information for automatic detecting and studying coastal upwelling system",
     "year": 2022,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2022-11-11",
+    "directors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ]
   },
   {
     "name": "Khaoula Karroum",
     "title": "Optimisation algorithms for monitoring and estimating air pollution",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-02-22",
+    "directors": [
+      {
+        "name": "Mohamed El Haziti",
+        "memberId": "membre-el-haziti-mohammed"
+      },
+      {
+        "name": "Hervé Delbarre"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Yann Ben Maïssa"
+      },
+      {
+        "name": "Anton Sokolov"
+      }
+    ]
   },
   {
     "name": "Said Iazzi",
     "title": "Morphological analysis of Arabic words based on surface patterns and graphs",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-07-10",
+    "directors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ]
   },
   {
     "name": "Marouane Nazih",
     "title": "Proximal optimisation methods for canonical polyadic decomposition: algorithmic implementations and applications to signal processing",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-07-15",
+    "directors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ]
   },
   {
     "name": "Khadija El Gajoui",
     "title": "Optical character recognition: the Amazigh language case",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-09-18",
+    "directors": [
+      {
+        "name": "Mohammed Oumsis"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Fadoua Ataa Allah",
+        "memberId": "membre-ataa-allah-fadoua"
+      }
+    ]
   },
   {
     "name": "Abderrazak Iazzi",
     "title": "Contribution to fall detection for older people using intelligent video surveillance: human posture and activity analysis",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-10-30",
+    "directors": [
+      {
+        "name": "Rachid Oulad Haj Thami"
+      },
+      {
+        "name": "Mohammed Rziza",
+        "memberId": "membre-rziza-mohammed"
+      }
+    ]
   },
   {
     "name": "Kaoutar Farhane",
     "title": "Design and optimisation of radar waveforms: simulations and applications to automotive driver-assistance radar",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-12-03",
+    "directors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ]
   },
   {
     "name": "Soufiane Faieq",
     "title": "AS3: a method for designing service-based adaptive systems for intelligent environments",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-12-01",
+    "directors": [
+      {
+        "name": "Moulay Driss Rahmani"
+      },
+      {
+        "name": "Agnès Front"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Rajaa Saidi",
+        "memberId": "membre-saidi-rajae"
+      }
+    ]
   },
   {
     "name": "Oussama Zeglazi",
     "title": "Stereo matching for intelligent transport systems",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-12-11",
+    "directors": [
+      {
+        "name": "Mohammed Rziza",
+        "memberId": "membre-rziza-mohammed"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Aouatif Amine",
+        "memberId": "membre-amine-aouatif"
+      }
+    ]
   },
   {
     "name": "Mehdi Srifi",
     "title": "A content-based recommender system : Application in the context of Arabic language",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-12-18",
+    "directors": [
+      {
+        "name": "Salma Mouline",
+        "memberId": "membre-mouline-salma"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Ayoub Aït Lahcen"
+      }
+    ]
   },
   {
     "name": "Anisse Khald",
     "title": "Object detection and tracking in omnidirectional image sequences",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-12-18",
+    "directors": [
+      {
+        "name": "Mohammed Rziza",
+        "memberId": "membre-rziza-mohammed"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Amina Radgui",
+        "memberId": "membre-radgui-amina"
+      }
+    ]
   },
   {
     "name": "Ayoub Lahmidi",
     "title": "Protection of biometric verification systems: contributions to fingerprint template protection",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-12-25",
+    "directors": [
+      {
+        "name": "Mohammed Rziza",
+        "memberId": "membre-rziza-mohammed"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ]
   },
   {
     "name": "Zineb Lamghari",
     "title": "Business process improvement using process mining techniques",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-06-04",
+    "directors": [
+      {
+        "name": "Moulay Driss Rahmani"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Rajaa Saidi",
+        "memberId": "membre-saidi-rajae"
+      }
+    ]
   },
   {
     "name": "Adil Aznag",
     "title": "Comparative study of wood anatomy in selected natural forest species of the Rif and Middle Atlas, and optimisation of the sawing method for thuya burl",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-02-27",
+    "directors": [
+      {
+        "name": "Mohamed Rahouti"
+      }
+    ]
   },
   {
     "name": "Bahae Abidi",
     "title": "Distributed processing in wireless sensor networks",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-01-23",
+    "directors": [
+      {
+        "name": "Mohamed El Haziti",
+        "memberId": "membre-el-haziti-mohammed"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Abdelilah Jilbab",
+        "memberId": "membre-jilbab-abdelilah"
+      }
+    ]
   },
   {
     "name": "Naima Bousnina",
     "title": "Biometric authentication systems’ security : Robustness against template database and spoofing attacks",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-02-27",
+    "directors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Mounia Mikram",
+        "memberId": "membre-mikram-mounia"
+      },
+      {
+        "name": "Sanaa Ghouzali"
+      }
+    ]
   },
   {
     "name": "Naima Otberdout",
     "title": "Deep manifold-valued representations for dynamic facial expression analysis and synthesis",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "BALLIHI Lahoussine",
+        "memberId": "membre-ballihi-lahoucine",
+        "provisional": true
+      }
+    ],
+    "defenseDate": "2021-06-17"
   },
   {
     "name": "Omar El Midaoui",
     "title": "Semantic query reformulation for geographic information retrieval on the Web: using taxonomies, latent semantic analysis and association rules generated in a Big Data context",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-06-05",
+    "directors": [
+      {
+        "name": "Moulay Driss Rahmani"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Abderrahim El Qadi",
+        "memberId": "membre-el-qadi-abderrahim"
+      }
+    ]
   },
   {
     "name": "Ahmed Mejdoubi",
     "title": "Cooperative intelligent transport systems: contributions to road traffic management problems",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-03-31",
+    "directors": [
+      {
+        "name": "Mohamed Ouadou"
+      },
+      {
+        "name": "Hacène Fouchal"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Ouadoudi Zytoune",
+        "memberId": "membre-zytoune-ouadoudi"
+      }
+    ]
   },
   {
     "name": "Ibtissame Bouhassoune",
     "title": "UHF RFID technology for biomedical applications: tag design and optimisation using metaheuristic algorithms",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "MINAOUI KHALID",
+        "memberId": "membre-minaoui-khalid",
+        "provisional": true
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "SAADANE RACHID",
+        "memberId": "membre-saadane-rachid",
+        "provisional": true
+      }
+    ],
+    "defenseDate": "2021-07-01"
   },
   {
     "name": "Jalil Elhassouni",
     "title": "Towards ontology-enhanced knowledgebased systems using ontology design patterns : application in credit risk management",
     "year": 2021,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2021-02-06",
+    "directors": [
+      {
+        "name": "Mohammed El Haziti",
+        "memberId": "membre-el-haziti-mohammed"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Abderrahim El Qadi",
+        "memberId": "membre-el-qadi-abderrahim"
+      }
+    ]
+  },
+  {
+    "name": "Zakariya Ghalmane",
+    "title": "Immunization strategies in complex networks with community structure",
+    "year": 2020,
+    "type": "Doctorat",
+    "defenseDate": "2020-09-12",
+    "directors": [
+      {
+        "name": "Mohammed El Hassouni",
+        "memberId": "membre-el-hassouni-mohammed"
+      }
+    ]
   },
   {
     "name": "Safaa Azzakhnini",
     "title": "Multimodal fusion-based approaches for multisensor systems: from performance improvement to ethical considerations",
     "year": 2020,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2020-12-16",
+    "directors": [
+      {
+        "name": "Lahoucine Ballihi",
+        "memberId": "membre-ballihi-lahoucine"
+      }
+    ]
   },
   {
     "name": "Btissam Zerhari",
     "title": "Contributions to data preprocessing: class noise removal and dimensionality reduction",
     "year": 2020,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2020-01-31",
+    "directors": [
+      {
+        "name": "Salma Mouline",
+        "memberId": "membre-mouline-salma"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Ayoub Aït Lahcen"
+      }
+    ]
   },
   {
     "name": "Khawla Asmi",
     "title": "Community detection in social networks",
     "year": 2020,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "LOTFI Dounia",
+        "memberId": "membre-lotfi-dounia",
+        "provisional": true
+      }
+    ],
+    "defenseDate": "2020-03-07"
   },
   {
     "name": "Fouad Yakoubi",
@@ -314,146 +842,339 @@
   {
     "name": "Noussaima El Khattabi",
     "title": "Study of the complexity of selected planar graphs: symmetric graphs",
-    "year": 2020,
-    "type": "Doctorat"
+    "year": 2019,
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Mohamed El Marraki"
+      }
+    ],
+    "sourceUrl": "https://www.fsr.ac.ma/DOC/avis-soutenences-theses/TH%C3%88SE%20EL%20KHATTABI%20Noussaima%2028-12.pdf",
+    "defenseDate": "2019-12-28"
   },
   {
     "name": "Ilyass Abouelaziz",
     "title": "No-reference quality assessment of 3D meshes: exploiting deep learning and visual saliency",
     "year": 2020,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2020-11-14",
+    "directors": [
+      {
+        "name": "Mohammed El Hassouni",
+        "memberId": "membre-el-hassouni-mohammed"
+      }
+    ]
   },
   {
     "name": "Mehdi El Krari",
     "title": "Adapting metaheuristics to solve transport-related combinatorial optimisation problems",
     "year": 2019,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2019-03-02",
+    "directors": [
+      {
+        "name": "Belaïd Ahiod"
+      }
+    ]
   },
   {
     "name": "Abdessamad Tafraouti",
     "title": "Fractal analysis of trabecular bone X-ray images for osteoporosis diagnosis",
     "year": 2019,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2019-07-24",
+    "directors": [
+      {
+        "name": "Mohammed El Hassouni",
+        "memberId": "membre-el-hassouni-mohammed"
+      }
+    ]
   },
   {
     "name": "Nisrine Ibadah",
     "title": "Intelligent approaches to realistic mobility modelling in mobile wireless networks",
     "year": 2019,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2019-12-14",
+    "directors": [
+      {
+        "name": "Mohammed Oumsis"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ]
   },
   {
     "name": "Elarbi El Alaouy",
     "title": "Contribution to the design of a decision-support computer system based on combining multi-agent systems and cellular automata: application to residential mobility simulation",
     "year": 2019,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2019-07-13",
+    "directors": [
+      {
+        "name": "Moulay Driss Rahmani"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Khadija Rhoulami",
+        "memberId": "membre-rhoulami-khadija"
+      }
+    ]
   },
   {
     "name": "Nabila Zrira",
     "title": "Contribution to the development of algorithms based on deep learning architectures for mobile robotics applications",
     "year": 2019,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2019-05-21",
+    "directors": [
+      {
+        "name": "El Houssine Bouyakhf"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Mohammed Majid Himmi",
+        "memberId": "membre-himmi-mohammed-majid"
+      }
+    ]
   },
   {
     "name": "Imad Iala",
     "title": "Contributions to deterministic MAC protocols for wireless sensor networks",
     "year": 2019,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2019-10-05",
+    "directors": [
+      {
+        "name": "Mohammed Rziza",
+        "memberId": "membre-rziza-mohammed"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Ouadoudi Zytoune",
+        "memberId": "membre-zytoune-ouadoudi"
+      }
+    ]
   },
   {
     "name": "Badr Ait Hammou",
     "title": "Distributed intelligent systems based on scalable machine learning and deep learning techniques for Big Data analytics : application to recommendation systems and real-time social media analysis",
     "year": 2019,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2019-12-26",
+    "directors": [
+      {
+        "name": "Salma Mouline",
+        "memberId": "membre-mouline-salma"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Ayoub Aït Lahcen"
+      }
+    ]
   },
   {
     "name": "Meryam Zeryouh",
     "title": "Efficient computational methods for two distance-based topological indices and applications on large networks",
     "year": 2019,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2019-07-13",
+    "directors": [
+      {
+        "name": "Mohamed El Marraki"
+      }
+    ]
   },
   {
     "name": "Marwan Lakhal",
     "title": "Hydrogen storage properties of magnesium hydride MgH2 by ab initio calculations and kinetic Monte Carlo simulations (KMC)",
     "year": 2019,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2019-07-23",
+    "directors": [
+      {
+        "name": "Mohammed Loulidi"
+      }
+    ]
   },
   {
     "name": "Meryem Talha",
     "title": "Automatic syntactic and semantic analysis of the Amazigh language",
     "year": 2019,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2019-07-10",
+    "directors": [
+      {
+        "name": "Ahmed Hammouch",
+        "memberId": "membre-hammouch-ahmed"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Siham Boulaknadel",
+        "memberId": "membre-boulaknadel-siham"
+      }
+    ]
   },
   {
     "name": "El Aouni Anass",
     "title": "Lagrangian coherent structures and physical processes of coastal upwelling",
     "year": 2019,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2019-09-24",
+    "directors": [
+      {
+        "name": "Hussein Yahia"
+      },
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ]
   },
   {
     "name": "Raihana Mokhlissi",
     "title": "The analysis of the structural properties and the spanning trees entropy of complex networks",
     "year": 2019,
-    "type": "Doctorat"
-  },
-  {
-    "name": "Abdessamad Tafraouti",
-    "title": "Fractal analysis of trabecular bone X-ray images for osteoporosis diagnosis",
-    "year": 2018,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2019-12-30",
+    "directors": [
+      {
+        "name": "Mohamed El Marraki"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Dounia Lotfi",
+        "memberId": "membre-lotfi-dounia"
+      }
+    ]
   },
   {
     "name": "Mourad Ouadou",
     "title": "Performance improvement in wireless sensor networks: from topology control to RFID integration",
     "year": 2018,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2018-01-13",
+    "sourceUrl": "https://sites.google.com/site/proffakhri/honneurs",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Safae Cherdal",
     "title": "Contribution to modelling and analysing the behaviour of complex systems: the case of a biological system",
     "year": 2018,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Salma Mouline",
+        "memberId": "membre-mouline-salma"
+      }
+    ],
+    "defenseDate": "2018-12-01"
   },
   {
     "name": "Asmae El Ghazi",
     "title": "Contribution to routing in wireless sensor networks using metaheuristics",
     "year": 2018,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2018-03-03",
+    "directors": [
+      {
+        "name": "Mohammed Abbad"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Belaïd Ahiod"
+      }
+    ]
   },
   {
     "name": "Rabii El Ghorfi",
     "title": "Modelling and evaluating information system governance using real options theory: development of a simulation platform for strategic investments",
     "year": 2018,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2018-01-20"
   },
   {
     "name": "Hajar Lazar",
     "title": "Modelling and simulation of urban road traffic mobility",
     "year": 2018,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2018-05-19",
+    "directors": [
+      {
+        "name": "Moulay Driss Rahmani"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Khadija Rhoulami",
+        "memberId": "membre-rhoulami-khadija"
+      }
+    ]
   },
   {
     "name": "Achraf Lyazidi",
     "title": "ONDAR and DAR-DSL: an ontology and a domain-specific language for modelling smart homes",
     "year": 2018,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Salma Mouline",
+        "memberId": "membre-mouline-salma"
+      }
+    ],
+    "defenseDate": "2018-12-01"
   },
   {
     "name": "Asmae Ait Mansour",
     "title": "Context-aware handover optimisation in heterogeneous wireless networks: supervision techniques and game theory",
     "year": 2018,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2018-04-28",
+    "directors": [
+      {
+        "name": "Noureddine Enneya"
+      }
+    ]
   },
   {
     "name": "Meryam El Mouhtadi",
     "title": "Content-based biometric image retrieval and indexing: application to fingerprints",
     "year": 2018,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2018-06-23",
+    "directors": [
+      {
+        "name": "Sanaa El Fkihi"
+      }
+    ]
   },
   {
     "name": "Salwa Lagdali",
     "title": "Higher-order statistics for texture analysis under noise and non-Gaussianity constraints",
     "year": 2018,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2018-09-22",
+    "directors": [
+      {
+        "name": "Mohammed Rziza",
+        "memberId": "membre-rziza-mohammed"
+      }
+    ]
   },
   {
     "name": "Soufiana Mekouar",
@@ -465,19 +1186,51 @@
     "name": "Khalid Fakhar",
     "title": "Contributions to score fusion in multibiometric recognition systems",
     "year": 2017,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2017-09-14",
+    "directors": [
+      {
+        "name": "Salma Mouline",
+        "memberId": "membre-mouline-salma"
+      }
+    ]
   },
   {
     "name": "Hamza Kamal Idrissi",
     "title": "Contributions to computer network security using behaviour-based intrusion detection systems, firewall policies, and storage and load-balancing algorithms",
     "year": 2017,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Mohamed El Marraki"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Ali Kartit"
+      }
+    ]
   },
   {
     "name": "Youssef Bendraou",
     "title": "Shot change detection and representative frame extraction in video sequences",
     "year": 2017,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2017-09-21",
+    "directors": [
+      {
+        "name": "Rachid Oulad Haj Thami"
+      },
+      {
+        "name": "Ahmed Salam"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Fedwa Essannouni",
+        "memberId": "membre-essannouni-fedwa"
+      }
+    ]
   },
   {
     "name": "Sidi Ahmed Ezzahidi",
@@ -489,49 +1242,138 @@
     "name": "Maroua Drissi",
     "title": "A multi-criteria real-time network selection framework in heterogeneous wireless environments for 5G systems : application to mobile and vehicular heterogeneous networks",
     "year": 2017,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2017-10-21",
+    "directors": [
+      {
+        "name": "Mohammed Oumsis"
+      }
+    ],
+    "sourceUrl": "https://fr.scribd.com/document/340425531/Titre-Resumes-rapport-2015-pdf"
   },
   {
     "name": "Said Ousguine",
     "title": "High-resolution image reconstruction",
     "year": 2017,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Mohammed Abbad"
+      }
+    ],
+    "coSupervisors": [
+      {
+        "name": "Fedwa Essannouni",
+        "memberId": "membre-essannouni-fedwa"
+      },
+      {
+        "name": "Leila Essannouni",
+        "memberId": "membre-essannouni-leila"
+      }
+    ],
+    "sourceUrl": "https://fr.scribd.com/document/340425531/Titre-Resumes-rapport-2015-pdf"
   },
   {
     "name": "Mounir Omari",
     "title": "Towards a perceptual measure for colour image quality assessment",
     "year": 2017,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Mohammed El Hassouni",
+        "memberId": "membre-el-hassouni-mohammed"
+      }
+    ]
+  },
+  {
+    "name": "Zaid Kartit",
+    "title": "Contribution to cloud computing security: Applying encryption algorithms to secure data in cloud storage",
+    "year": 2016,
+    "type": "Doctorat",
+    "defenseDate": "2016-10-22",
+    "directors": [
+      {
+        "name": "Mohamed El Marraki"
+      }
+    ]
   },
   {
     "name": "Abdelali Saidi",
     "title": "A mobile-agent system for detecting DoS/DDoS attacks in cloud computing",
     "year": 2016,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2016-07-18",
+    "sourceUrl": "https://sites.google.com/site/proffakhri/honneurs",
+    "directors": [
+      {
+        "name": "Mohamed El Marraki"
+      }
+    ]
   },
   {
     "name": "Btihal El Ghali",
     "title": "Contextual models for recommendation and query expansion in information retrieval",
     "year": 2016,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Mohamed Ouadou"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Abderrahim El Qadi",
+        "memberId": "membre-el-qadi-abderrahim"
+      }
+    ]
   },
   {
     "name": "Brahim Elmaroud",
     "title": "Performance analysis and improvement of FBMC systems in nonlinear and asynchronous wireless transmissions",
     "year": 2016,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ],
+    "defenseDateStatus": "disputed",
+    "defenseDateEvidence": [
+      {
+        "date": "2016-06-18",
+        "url": "https://sites.google.com/site/ouadoudizytoune/professional-activities"
+      },
+      {
+        "date": "2016-06-25",
+        "url": "https://sites.google.com/view/faissalelbouanani/professional-activities"
+      }
+    ]
   },
   {
     "name": "Imane Dbibih",
     "title": "Contribution to MAC-layer optimisation in wireless sensor networks",
     "year": 2016,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2016-05-28",
+    "sourceUrl": "https://sites.google.com/site/proffakhri/honneurs",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Brahim Akbil",
     "title": "Performance optimisation of multiple-access techniques using chaotic systems and user grouping",
     "year": 2016,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2016-04-30",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ],
+    "sourceUrl": "https://sites.google.com/site/ouadoudizytoune/professional-activities"
   },
   {
     "name": "Hamd Ait Abdelali",
@@ -543,13 +1385,29 @@
     "name": "Meryem Benyoussef",
     "title": "Medical image watermarking based on visual cryptography",
     "year": 2016,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Mohamed El Marraki"
+      }
+    ],
+    "coSupervisors": [
+      {
+        "name": "Samira Mabtoul"
+      }
+    ],
+    "sourceUrl": "https://fr.scribd.com/document/340425531/Titre-Resumes-rapport-2015-pdf"
   },
   {
     "name": "Sahbani Hajar",
-    "title": "Title not provided",
+    "title": "Study of the number of spanning trees in planar networks",
     "year": 2016,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Mohamed El Marraki"
+      }
+    ]
   },
   {
     "name": "Mohamed Nabil SAIDI",
@@ -561,97 +1419,259 @@
     "name": "Noureddine Lakouari",
     "title": "Study of road traffic behaviour at intersections and on controlled-access roads: cellular automaton models",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2015-10-31",
+    "directors": [
+      {
+        "name": "Hamid Ez-Zahraouy"
+      }
+    ],
+    "sourceUrl": "https://lamcsciurlcnrst.wordpress.com/espace-doctorants/"
   },
   {
     "name": "Ali Jorio",
     "title": "Spectral classification-based clustering for energy optimisation in homogeneous wireless sensor networks",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Mohammed Abbad"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Sanaa El Fkihi"
+      }
+    ]
   },
   {
     "name": "Noureddine Assad",
     "title": "Optimising wireless sensor network deployment: surveillance area coverage and network connectivity in an intrusion detection application",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Mohamed Ouadou"
+      }
+    ],
+    "coSupervisors": [
+      {
+        "name": "Moulay Ahmed Faqihi",
+        "memberId": "membre-faqihi-ahmed"
+      }
+    ],
+    "sourceUrl": "https://fr.scribd.com/document/340425531/Titre-Resumes-rapport-2015-pdf",
+    "defenseDate": "2015-12-05",
+    "defenseDateSourceUrl": "https://sites.google.com/site/ouadoudizytoune/professional-activities"
   },
   {
     "name": "Alaaeddine Yousfi",
     "title": "Smart business process improvement for process-aware information systems",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2015-12-05",
+    "directors": [
+      {
+        "name": "Rajaa Saidi",
+        "memberId": "membre-saidi-rajae"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Salma Mouline",
+        "memberId": "membre-mouline-salma"
+      },
+      {
+        "name": "Anind Dey"
+      }
+    ]
   },
   {
     "name": "Hicham Badri",
     "title": "Sparse and scale-invariant methods in image processing",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2015-12-01",
+    "directors": [
+      {
+        "name": "Mohammed El Hassouni",
+        "memberId": "membre-el-hassouni-mohammed",
+        "provisional": true
+      }
+    ]
   },
   {
     "name": "Saı̈d Ouatik El Alaou",
     "title": "Statistical and semantic approaches to information access in Arabic-language text collections",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Maryam Lafkih",
     "title": "Security analysis of biometric cryptosystems",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2015-11-21",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Ismail Bennis",
     "title": "Contribution to routing protocols in wireless sensor networks: application to agricultural monitoring",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Hacène Fouchal"
+      }
+    ]
   },
   {
     "name": "Ayoub Tamim",
     "title": "Satellite image segmentation and classification: application to detecting Moroccan coastal upwelling areas and developing spatiotemporal monitoring software",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2015-09-22",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      },
+      {
+        "name": "Khalid Daoudi"
+      },
+      {
+        "name": "Abderrahman Atillah"
+      }
+    ]
   },
   {
     "name": "Hasnaa El Khattabi",
     "title": "Video quality measurement using neural networks",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Aziz Ouaarab",
     "title": "Solving combinatorial optimisation problems using nature-inspired metaheuristics: cuckoo search via Lévy flights",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Mohammed Abbad"
+      }
+    ],
+    "sourceUrl": "https://ucarech.uca.ma/open-research/teacher.php?book=45&id=468"
   },
   {
     "name": "Othmane Alaoui Fdili",
     "title": "Multicriteria quality-of-service optimisation in wireless multimedia sensor networks",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2015-06-10",
+    "coSupervisors": [
+      {
+        "name": "Youssef Fakhri",
+        "memberId": "membre-fakhri-youssef"
+      }
+    ],
+    "sourceUrl": "https://sites.google.com/site/proffakhri/encadrement",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Tariq Lajouad",
     "title": "Moving object tracking in video sequences using metaheuristics",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2015-04-04",
+    "directors": [
+      {
+        "name": "Mohammed Rziza",
+        "memberId": "membre-rziza-mohammed"
+      }
+    ]
   },
   {
     "name": "Nawal Alioua",
     "title": "Facial feature extraction and analysis: application to driver drowsiness",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2015-03-28",
+    "directors": [
+      {
+        "name": "Mohammed Rziza",
+        "memberId": "membre-rziza-mohammed"
+      },
+      {
+        "name": "Abdelaziz Bensrhair"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Aouatif Amine",
+        "memberId": "membre-amine-aouatif"
+      },
+      {
+        "name": "Alexandrina Rogozan"
+      }
+    ]
   },
   {
     "name": "Rkia Aouinatou",
     "title": "Identity-based encryption (IBE): proposal and implementation",
     "year": 2015,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2015-02-07",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Awatif Rouijel",
     "title": "Multilinear algebraic methods for blind source separation: algorithms, simulations and applications to mobile radio communication systems",
-    "year": 2015,
-    "type": "Doctorat"
+    "year": 2014,
+    "type": "Doctorat",
+    "defenseDate": "2014-11-25",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Khalid Minaoui",
+        "memberId": "membre-minaoui-khalid"
+      }
+    ]
   },
   {
     "name": "Khalid MINAOUI",
@@ -692,80 +1712,201 @@
   {
     "name": "Anouar Darif",
     "title": "Contributions to improving the performance of IR-UWB-based wireless sensor networks",
-    "year": 2014,
-    "type": "Doctorat"
+    "year": 2015,
+    "type": "Doctorat",
+    "defenseDate": "2015-01-22",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Rachid Saadane",
+        "memberId": "membre-saadane-rachid"
+      }
+    ]
   },
   {
     "name": "Fatima Zahra Benamar",
     "title": "Time-to-collision estimation in catadioptric vision",
     "year": 2014,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2014-10-18",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "El Mustapha Mouaddib"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Sanaa El Fkihi"
+      },
+      {
+        "name": "Cédric Demonceaux"
+      }
+    ]
   },
   {
     "name": "Samir Bara",
     "title": "Medical image analysis and segmentation: application to brain MRI for tumour detection",
     "year": 2014,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2014-09-13",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Ahmed Hammouch",
+        "memberId": "membre-hammouch-ahmed"
+      }
+    ]
   },
   {
     "name": "Chouaib Moujahdi",
     "title": "Protection of biometric security systems: contributions to biometric template protection",
     "year": 2014,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2014-06-28",
+    "directors": [
+      {
+        "name": "Mohammed Rziza",
+        "memberId": "membre-rziza-mohammed"
+      }
+    ]
   },
   {
     "name": "Zakaria Mohammadi",
     "title": "Ultra-wideband channel modelling and performance simulation in wireless body area networks",
     "year": 2014,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2014-04-04",
+    "directors": [
+      {
+        "name": "Rachid Saadane",
+        "memberId": "membre-saadane-rachid"
+      }
+    ]
   },
   {
     "name": "Dounia Lotfi",
     "title": "Evaluating the number of spanning trees in a planar network",
     "year": 2014,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2014-04-04",
+    "directors": [
+      {
+        "name": "Mohamed El Marraki"
+      }
+    ]
   },
   {
     "name": "Mohamed Essalih",
     "title": "Study of topological indices, their QSAR/QSPR applications and their correlations with plerograph and kenograph molecular representations",
     "year": 2013,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2013-12-21",
+    "directors": [
+      {
+        "name": "Mohamed El Marraki"
+      }
+    ]
   },
   {
     "name": "Said El Abdellaoui",
     "title": "Study and performance analysis of a virtual MIMO cooperative system for wireless sensor networks",
     "year": 2013,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2013-09-07",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Youssef Fakhri",
+        "memberId": "membre-fakhri-youssef"
+      }
+    ]
   },
   {
     "name": "Yann Ben Maı̈ssa",
     "title": "Contribution to modelling and verification of wireless sensor networks",
     "year": 2013,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2013-09-21",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Salma Mouline",
+        "memberId": "membre-mouline-salma"
+      }
+    ]
   },
   {
     "name": "Ahmed Drissi El Maliani",
     "title": "Stochastic modelling of textured images",
     "year": 2013,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2013-07-20",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Fadoua Bahja",
     "title": "Real-time speech pitch detection: application to pathological voices",
     "year": 2013,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2013-07-09",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Elhassane Ibn Elhaj"
+      },
+      {
+        "name": "Joseph Di Martino"
+      }
+    ]
   },
   {
     "name": "Asmâa Elouerkhaoui",
     "title": "Design and implementation of specialised metasearch engines",
     "year": 2013,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2013-06-15",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Abdelkaher Ait Abdelouahad",
     "title": "Reduced-reference quality measures based on natural scene statistics",
     "year": 2013,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2013-06-01",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Mohammed El Hassouni",
+        "memberId": "membre-el-hassouni-mohammed"
+      }
+    ]
   },
   {
     "name": "Mohammed el HASSOUNI",
@@ -777,55 +1918,137 @@
     "name": "Ayoub Ait Lahcen",
     "title": "Developing component-based applications using a data-centred approach in a service-oriented and peer-to-peer architecture: specification, analysis and middleware",
     "year": 2012,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2012-12-15",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Didier Parigot"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Salma Mouline",
+        "memberId": "membre-mouline-salma"
+      }
+    ]
   },
   {
     "name": "Nawal El Hamdouni",
     "title": "Hybrid EMD/SAS technique for audio watermarking: a potential approach to increasing transmission rates",
     "year": 2012,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2012-11-10",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Reda Jourani",
     "title": "Automatic speaker recognition using large-margin Gaussian mixture models",
     "year": 2012,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2012-09-06",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Hind Anoual",
     "title": "Text detection and localisation in natural scene images: application to Moroccan licence plate detection",
     "year": 2012,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2012-07-14",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ],
+    "sourceUrl": "https://toubkal.imist.ma/items/1be4fbe6-5d06-4140-9279-24228a10dc53/full"
   },
   {
     "name": "Hajar Bouirouga",
     "title": "Recognition of adult video scenes",
     "year": 2012,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2012-06-30",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Lahoucine Ballihi",
     "title": "3D facial biometrics through geometric feature learning: applications to face recognition and gender classification",
     "year": 2012,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2012-05-12",
+    "directors": [
+      {
+        "name": "Mohamed Daoudi"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Boulbaba Ben Amor"
+      }
+    ]
   },
   {
     "name": "Ibrahim Guelzim",
     "title": "Contributions to perspective and omnidirectional image processing using statistical tools",
     "year": 2012,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2012-05-12",
+    "directors": [
+      {
+        "name": "Ahmed Hammouch",
+        "memberId": "membre-hammouch-ahmed"
+      }
+    ]
   },
   {
     "name": "Ali El Akadi",
     "title": "Contribution to relevant variable selection in supervised classification: applications to gene selection for DNA microarrays and facial feature selection",
     "year": 2012,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2012-03-31",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Abdeljalil El Ouardighi",
+        "memberId": "membre-el-ouardighi-abdeljalil"
+      }
+    ]
   },
   {
     "name": "Miryem Hrarti",
     "title": "H.264/AVC rate control optimisation based on a new rate–quantisation model and selective bit allocation",
-    "year": 2012,
-    "type": "Doctorat"
+    "year": 2011,
+    "type": "Doctorat",
+    "defenseDate": "2011-12-10",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Mohamed-Chaker Larabi"
+      }
+    ]
   },
   {
     "name": "Abdeljalil ELOUARDIGHI",
@@ -834,46 +2057,80 @@
     "type": "HDR"
   },
   {
-    "name": "Miryem Hrarti",
-    "title": "H.264/AVC rate control optimisation based on a new rate–quantisation model and selective bit allocation",
-    "year": 2011,
-    "type": "Doctorat"
-  },
-  {
     "name": "Abdenaceur Boudlal",
     "title": "Modelling video sequences using Gaussian mixtures: application to motion estimation",
     "year": 2011,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2011-12-03",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Ali Radi",
     "title": "Design of a new intrusion prevention system based on a three-level security policy",
     "year": 2011,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2011-11-26",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ],
+    "sourceUrl": "https://www.yumpu.com/fr/document/view/20973593/universite-mohammed-v-agdal-faculte-des-sciences-"
   },
   {
     "name": "Ali Kartit",
     "title": "A new intrusion detection approach and a study of issues in deploying security policies in computer networks",
     "year": 2011,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2011-11-05",
+    "directors": [
+      {
+        "name": "Mohamed El Marraki"
+      }
+    ]
   },
   {
     "name": "Hamid Bennis",
     "title": "Paper microstructure characterization by image analysis",
     "year": 2011,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2011-07-25",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Rachid Benslimane"
+      }
+    ]
   },
   {
     "name": "Amir Moilim",
     "title": "Advanced techniques for multicomponent signal processing: application to seismic wave separation",
     "year": 2011,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2011-06-17",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Hassan El Maia",
     "title": "Contribution of colour–texture combination to remote sensing image classification: application to forest mapping",
     "year": 2011,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2011-05-26",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Abderrahim EL QADI",
@@ -897,264 +2154,752 @@
     "name": "Samira Mabtoul",
     "title": "Image watermarking using complex wavelets: applications to copyright protection and image integrity",
     "year": 2010,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2010-12-30",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Amina Radgui",
     "title": "Contributions to optical flow estimation in omnidirectional vision",
     "year": 2010,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2010-12-13",
+    "directors": [
+      {
+        "name": "El Mustapha Mouaddib"
+      },
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Cédric Demonceaux"
+      },
+      {
+        "name": "Mohammed Rziza",
+        "memberId": "membre-rziza-mohammed"
+      }
+    ]
   },
   {
     "name": "Mohammed Nabil Saidi",
     "title": "Pattern and object recognition in uncertain environments: application to radar target recognition",
     "year": 2010,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2010-12-01",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Ali Khenchaf"
+      }
+    ]
   },
   {
     "name": "Khalid Ait Sghir",
     "title": "Contributions of cyclostationarity and blind identification to cutting-tool diagnostics",
     "year": 2010,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2010-11-11",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Brahim Elbhiri",
     "title": "Distributed average consensus algorithm and hierarchical clustering protocols for wireless sensor networks",
     "year": 2010,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2010-10-26",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Hamadi Ould Abdellahi",
     "title": "Mobile radio channel equalisation and study of the IDMA (Interleave Division Multiple Access) technique",
     "year": 2010,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2010-07-03",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Lamia Benameur",
     "title": "Contribution to complex optimisation using swarm intelligence techniques",
     "year": 2010,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2010-05-13",
+    "directors": [
+      {
+        "name": "A. A. El Imrani"
+      }
+    ]
   },
   {
     "name": "Elhoussaine Ziyati",
     "title": "OLAP query optimisation in data warehouses: a genetic fragmentation-based approach",
     "year": 2010,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2010-05-08",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ],
+    "coSupervisors": [
+      {
+        "name": "Abderrahim El Qadi",
+        "memberId": "membre-el-qadi-abderrahim"
+      }
+    ],
+    "sourceUrl": "https://studylibfr.com/doc/2909805/th%C3%A8se-de-doctorat-pr%C3%A9sent%C3%A9e-par-elhoussaine"
   },
   {
     "name": "Ouadoudi Zytoune",
     "title": "Energy efficiency routing protocols for wireless sensor networks : contribution to lifetime maximisation",
     "year": 2010,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2010-04-24",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Khalid Minaoui",
     "title": "Binary sequences and signal processing for radar",
     "year": 2010,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Thierry Chonavel"
+      },
+      {
+        "name": "Benayad Nsiri"
+      }
+    ],
+    "defenseDate": "2010-04-03"
   },
   {
     "name": "Mounir Ait Kerroum",
     "title": "Contribution of information theory to texture parameter selection for thematic classification of remote sensing images",
     "year": 2010,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2010-03-20",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Abdeslam Jakimi",
-    "title": "Contribution of information theory to texture parameter selection for thematic classification of remote sensing images",
+    "title": "Software support for transformational approaches and code generation",
     "year": 2009,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2009-11-14",
+    "directors": [
+      {
+        "name": "Mohammed Elkoutbi"
+      }
+    ],
+    "sourceUrl": "https://www.yumpu.com/fr/document/view/21012534/these-de-doctorat-faculte-des-sciences-rabat"
   },
   {
     "name": "Majdoulayne Hanifi",
     "title": "Texture feature extraction for satellite image classification",
     "year": 2009,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2009-11-02",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Rajaa Saidi",
     "title": "Design and use of business process components for information systems",
     "year": 2009,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2009-09-26",
+    "directors": [
+      {
+        "name": "Dominique Rieu"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Agnès Front"
+      },
+      {
+        "name": "Mounia Fredj"
+      }
+    ]
   },
   {
     "name": "Imane Daoudi",
     "title": "Similarity search in multimedia databases: application to content-based image retrieval",
     "year": 2009,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2009-07-17",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Atilla Baskurt"
+      }
+    ]
   },
   {
     "name": "Soufiane Idbraim",
-    "title": "Spatial information extraction and classification methods in remote sensing imagery",
+    "title": "Methods for extracting spatial information and classifying remote sensing imagery: applications to thematic mapping of the Agadir region (Morocco)",
     "year": 2009,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2009-07-16",
+    "directors": [
+      {
+        "name": "Danielle Ducrot"
+      },
+      {
+        "name": "Driss Mammass"
+      },
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ],
+    "sourceUrl": "https://utheme.univ-tlse3.fr/files/original/eb3f53b5523e60be47240e311e7c500f906adb95.pdf#page=1"
   },
   {
     "name": "Mohamed El Aroussi",
     "title": "Information fusion towards a robust face recognition system",
     "year": 2009,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2009-07-11",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Asmaa Amehraye",
     "title": "Speech denoising and its applications",
     "year": 2009,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2009-05-15",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine",
+        "institution": "Rabat"
+      },
+      {
+        "name": "Samir Saoudi",
+        "institution": "Télécom Bretagne"
+      }
+    ],
+    "cotutelle": true,
+    "coSupervisors": [
+      {
+        "name": "Dominique Pastor"
+      }
+    ],
+    "sourceUrl": "https://www.academia.edu/3415287/Dossier_dHabilitationa_Diriger_des_Recherches_pr%C3%A9sent%C3%A9_devant_lUniversit%C3%A9_de_Bretagne_Occidentale_par"
   },
   {
     "name": "Aouatif Amine",
     "title": "Feature extraction and selection for dimensionality reduction in pattern recognition and their application in face recognition",
     "year": 2009,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2009-04-25",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Sanaa Ghouzali",
     "title": "Generalized Gaussian model for blockDCT based skin detection",
     "year": 2009,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2009-03-17",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Abdelilah Jilbab",
     "title": "Filtering illicit websites: contribution to image-type recognition based on the maximum entropy principle",
     "year": 2009,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2009-02-28",
+    "sourceUrl": "https://fr.doczz.net/doc/5429150/rapport-d-activit%C3%A9s-2003-2009",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Nourddine Enneya",
     "title": "Mobility in support of ad hoc routing",
     "year": 2009,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2009-02-07",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Moulay Ahmed Faqihi",
     "title": "Study and optimisation of MC-CDMA techniques for future mobile radio transmission generations",
     "year": 2009,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2009-01-22",
+    "sourceUrl": "https://fr.doczz.net/doc/5429150/rapport-d-activit%C3%A9s-2003-2009",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Atman Jbari",
     "title": "Blind source separation using reference contrasts and time–scale content analysis",
     "year": 2009,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2009-01-10",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Sanaa El Fkihi",
     "title": "Tree-indexed probabilistic models: application to skin detection in colour images",
     "year": 2008,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2008-12-20",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine",
+        "institution": "Rabat"
+      },
+      {
+        "name": "Mohamed Daoudi",
+        "institution": "Lille"
+      }
+    ],
+    "cotutelle": true,
+    "sourceUrl": "https://pepite-depot.univ-lille.fr/LIBRE/EDSPI/2008/50376-2008-El_Fkihi.pdf#page=1"
   },
   {
     "name": "Mounia Mikram",
     "title": "Object tracking in image sequences using an appearance model: design and evaluation",
     "year": 2008,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2008-12-15",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Mohamed Najim"
+      }
+    ]
   },
   {
     "name": "Tariq Zahratahdi",
     "title": "Algorithms for quality of service in IP networks",
     "year": 2008,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2008-11-01",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Najlae Idrissi",
     "title": "Image database browsing: incorporating texture attributes",
     "year": 2008,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2008-10-18",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "José Martinez"
+      }
+    ]
   },
   {
     "name": "Siham Boulaknadel",
     "title": "Arabic NLP and information retrieval in a specialist field: contributions of morphological and syntactic knowledge to indexing",
     "year": 2008,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2008-10-18",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Manal Taoufiki",
     "title": "Reference contrasts for Gaussian and non-Gaussian source separation",
     "year": 2008,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2008-09-25",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Mohamed Ould Djibril",
     "title": "Contributions to arabesque retrieval and indexing",
     "year": 2008,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2008-09-16",
+    "directors": [
+      {
+        "name": "Rachid Oulad Haj Thami"
+      }
+    ]
   },
   {
     "name": "Khalid Sabri",
+    "defenseDate": "2008-09-12",
     "title": "Contribution of the cyclostationarity hypothesis to convolutive mixture separation: applications to mechanical and biomechanical signals",
     "year": 2008,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "François Guillet"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Abdellah Adib"
+      },
+      {
+        "name": "Mohamed El Badaoui"
+      }
+    ]
   },
   {
     "name": "Hicham Ghennioui",
     "title": "Blind separation of linear convolutive mixtures of correlated sources",
     "year": 2008,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2008-07-19",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Jamal Eddine Rougui",
     "title": "Audio document indexing: the case of large data volumes",
     "year": 2008,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2008-07-16",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Leila Essannouni",
     "title": "Image matching and face tracking",
     "year": 2008,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2008-07-15",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Moulay Youssef Hadi",
     "title": "OLVISu: an online video indexing and summary generation system",
     "year": 2008,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2008-06-27",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Rachid Oulad Haj Thami"
+      }
+    ]
   },
   {
     "name": "Fadoua Ataa Allah",
     "title": "Information retrieval : applications to English and Arabic documents",
     "year": 2008,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2008-05-23",
+    "directors": [
+      {
+        "name": "William I. Grosky"
+      }
+    ]
   },
   {
     "name": "Brahim Bouda",
     "title": "Contribution to the development of algorithms for detecting visual primitives (points and edges) in images: application to motion parameter estimation",
     "year": 2008,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2008-02-08",
+    "directors": [
+      {
+        "name": "Lhoussaine Masmoudi"
+      }
+    ]
   },
   {
     "name": "Ahmed KADA",
     "title": "Contribution to evolutionary techniques and algorithms for information processing and communication: applications to telecommunications, security and networks",
     "year": 2007,
-    "type": "HDR"
+    "type": "Doctorat",
+    "degree": "Doctorat d’État",
+    "defenseDate": "2007-01-03",
+    "sourceUrl": "https://fr.doczz.net/doc/5429150/rapport-d-activit%C3%A9s-2003-2009"
   },
   {
     "name": "Hicham Laanaya",
     "title": "Classification in uncertain environments: application to sediment characterisation",
     "year": 2007,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2007-12-14",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Ali Khenchaf"
+      }
+    ]
   },
   {
     "name": "Youssef Fakhri",
     "title": "Mobile radio resource allocation for a wireless OFDM system: an information theory-based contribution",
     "year": 2007,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2007-11-17",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   },
   {
     "name": "Fedwa Essannouni",
     "title": "Robust, low-complexity motion estimation in video sequences",
     "year": 2007,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2007-09-10",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Rachid Oulad Haj Thami"
+      },
+      {
+        "name": "A. Salam"
+      }
+    ]
   },
   {
     "name": "Rachid Saadane",
     "title": "Characterisation and modelling of an indoor ultra-wideband channel based on information theory",
     "year": 2007,
-    "type": "Doctorat"
+    "type": "Doctorat",
+    "defenseDate": "2007-07-10",
+    "directors": [
+      {
+        "name": "Driss Aboutajdine"
+      },
+      {
+        "name": "Aawatif Menouni Hayar"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Driss Aboutajdine",
+        "provisional": true
+      },
+      {
+        "name": "Aawatif Menouni Hayar",
+        "provisional": true
+      }
+    ]
   },
   {
     "name": "Elhassane IBNELHAJ",
     "title": "Video processing and analysis: restoration, face recognition and watermarking protection",
     "year": 2006,
     "type": "HDR"
+  },
+  {
+    "name": "Ahmed MEZIANE",
+    "type": "Doctorat",
+    "year": 2003,
+    "title": "Techniques de déconvolution aveugle des signaux non gaussiens : application aux signaux de communications",
+    "defenseDate": "2003-03-27",
+    "degree": "Doctorat d’État",
+    "sourceUrl": "https://fr.doczz.net/doc/5429150/rapport-d-activit%C3%A9s-2003-2009"
+  },
+  {
+    "name": "Ahmed TAMTAOUI",
+    "type": "Doctorat",
+    "year": 2003,
+    "title": "Élaboration de nouvelles mesures de dégradations des images numériques. Application en codage d’image",
+    "defenseDate": "2003-05-12",
+    "degree": "Doctorat d’État",
+    "sourceUrl": "https://fr.doczz.net/doc/5429150/rapport-d-activit%C3%A9s-2003-2009"
+  },
+  {
+    "name": "Mohamed EL HAZITI",
+    "type": "Doctorat",
+    "year": 2003,
+    "title": "Contribution à la compression et à la sécurité des données multimédias : cas des images numériques",
+    "defenseDate": "2003-10-04",
+    "degree": "Doctorat national",
+    "sourceUrl": "https://fr.doczz.net/doc/5429150/rapport-d-activit%C3%A9s-2003-2009"
+  },
+  {
+    "name": "Abdellah ADIB",
+    "type": "Doctorat",
+    "year": 2004,
+    "title": "Séparation aveugle de sources : fonctions de contrastes et systèmes à références",
+    "defenseDate": "2004-07-24",
+    "degree": "Doctorat d’État",
+    "sourceUrl": "https://fr.doczz.net/doc/5429150/rapport-d-activit%C3%A9s-2003-2009"
+  },
+  {
+    "name": "Ahmed HAMMOUCH",
+    "type": "Doctorat",
+    "year": 2004,
+    "title": "Apport comparatif en cartographie forestière de l’analyse spatiale de la texture et de la transformée en paquets d’ondelettes",
+    "defenseDate": "2004-12-01",
+    "degree": "Doctorat d’État",
+    "sourceUrl": "https://fr.doczz.net/doc/5429150/rapport-d-activit%C3%A9s-2003-2009"
+  },
+  {
+    "name": "Mohammed OUMSIS",
+    "type": "Doctorat",
+    "year": 2016,
+    "title": "Amélioration des performances et routage multi-chemins dans les MANET",
+    "defenseDate": "2016-10-29",
+    "directors": [
+      {
+        "name": "Driss ABOUTAJDINE"
+      }
+    ],
+    "sourceUrl": "https://studylibfr.com/doc/7913850/th%C3%A8se-de-doctorat-mohammed-oumsis-discipline-----sciences..."
+  },
+  {
+    "name": "Youssef MOURCHID",
+    "type": "Doctorat",
+    "year": 2019,
+    "directors": [
+      {
+        "name": "Mohammed El Hassouni",
+        "memberId": "membre-el-hassouni-mohammed"
+      }
+    ],
+    "title": "Réseaux complexes pour l’analyse des images et des vidéos",
+    "defenseDate": "2019-09-28",
+    "sourceUrl": "https://toubkal.imist.ma/server/api/core/bitstreams/0a46183e-2792-4618-9f5c-6a97f0fd6472/content#page=1"
+  },
+  {
+    "name": "Zineb AARAB",
+    "type": "Doctorat",
+    "year": 2018,
+    "defenseDate": "2018-10-27",
+    "title": "A model-driven approach for the design and the development of context-aware event-oriented applications",
+    "directors": [
+      {
+        "name": "Rajaa Saidi"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Moulay Driss Rahmani"
+      }
+    ],
+    "sourceUrl": "https://sites.google.com/site/rajaasaidi/encadrement"
+  },
+  {
+    "name": "Maryam RADGUI",
+    "type": "Doctorat",
+    "year": 2015,
+    "defenseDate": "2015-06-13",
+    "title": "Décomposition et adaptation des processus métiers BPMN pour les systèmes d’information flexibles",
+    "directors": [
+      {
+        "name": "Rajaa Saidi"
+      }
+    ],
+    "coDirectors": [
+      {
+        "name": "Salma Mouline",
+        "memberId": "membre-mouline-salma"
+      }
+    ],
+    "sourceUrl": "https://sites.google.com/site/rajaasaidi/encadrement"
+  },
+  {
+    "name": "Mohammed El Hassouni",
+    "title": "Denoising video sequences in the presence of highly impulsive noise",
+    "year": 2005,
+    "type": "Doctorat",
+    "directors": [
+      {
+        "name": "Hocine Cherifi"
+      },
+      {
+        "name": "Driss Aboutajdine"
+      }
+    ]
   }
 ]
